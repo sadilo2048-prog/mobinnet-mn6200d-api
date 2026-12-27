@@ -1,0 +1,2078 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+
+<html>
+<head>
+    <META HTTP-EQUIV="Expires" CONTENT="0"/>
+    <META HTTP-EQUIV="Pragma" CONTENT="no-cache"/>
+    <META HTTP-EQUIV="Cache-control" CONTENT="no-cache, no-store, must-revalidate"/>
+    <META HTTP-EQUIV="Cache" CONTENT="no-cache"/>
+    <meta http-equiv="Content-Type" content="text/html" charset="utf-8" />
+    <meta http-equiv="content-language" content="en-US" />
+    <meta name="page" content="overview" />
+    <meta name="description" content="system info" />
+    <meta name="format-detection" content="telephone=no,email=no,address=no"> 
+    <meta name="stok" content="821E3F847D54AA5B8DD868AE9849440F25EB951F99FE03B989390610467EA2867BF94FC06F170E5E59C20606448BB9DED3F86DA3AA7DA086DA52AF041E4C7771B1CF4E1F27F2D60FE01E6375E08ECB37165BD1E5087834928D403546F7284A0C1CD6FA572471D2EC6FA6E5BC67223CEFB8E857F730E6CEE23D917B499B1564AF">
+
+    <title>4G LTE WiFi Router</title>
+
+    <link href="css/index.css" rel="stylesheet" type="text/css" />
+    <script src="js/jquery-1.11.2.min.js"></script>
+    <script src="js/ajaxbasic.js"></script>
+    <script src="js/cpe_api/cpe_basic.js"></script>
+    <script src="js/cpe_api/cpe_api.js"></script>
+    <script src="js/online_update.js"></script>
+    <link href="css/box_menu.css" rel="stylesheet" type="text/css" />
+
+    <script type="text/javascript">
+        $(function(){
+            Display_box_menu();
+			
+        });
+		fotaSetting();
+        function Display_box_menu(){
+            var json_URI = "data/left_nav.json";
+            var pass_level = localStorage.getItem("level");
+            Gen_box_menu("left-side", json_URI, pass_level);
+        }
+
+    </script>
+    <script type="text/javascript" src="js/echarts.simple.min.js"></script>
+</head>
+
+<body>
+<div id="frame">
+
+    <div id="top"></div>
+    <div id="middle">
+        <div id="left-side">
+        </div>
+        <div id="content">
+            <div>
+                <!--Add SIM card, network port, whether it is connected to the Internet-->
+                <div class="ov_top">
+                    <a id="ov_content" name="ov_content" style="line-height: 40px">Current State
+                        <div id="status-nav">
+                            <div class="status_box">
+                                <div class="iphone_count_icons">
+                                    <!--<img style="vertical-align: middle; margin: 0px 0 5px 0px;" src="img/iphone_count.png">-->
+                                </div>
+                                <div class="status_right">
+                                    <span class="status_right-top" id="connect_device_number">1</span>
+                                    <span class="status_right-bottom">Devices Connected</span>
+                                </div>
+                            </div>
+
+                            <div class="status_box">
+                                <div class="wifi_connection_icons" id="lan_connection_icons">
+                                </div>
+                               <div class="status_right">
+                                    <span class="status_right-top" id="lannetstat">Link Up</span>
+                                    <span class="status_right-bottom" style="">Lan State</span>
+                               </div>
+                            </div>
+
+                            <div class="status_box">
+                                <div class="connection_quality_icons" id="status_icons_jquery">
+                                    <!--<img style="vertical-align: middle; margin: 0px 0 5px 0px;" src="img/Signal_5_1.png">-->
+                                </div>
+                                <div class="status_right">
+                                    <span class="status_right-top" id="quality">Good</span>
+                                    <span class="status_right-bottom">Signal Intensity</span>
+                                </div>
+                            </div>
+                            <div class="status_box">
+                                <div class="wifi_connection_icons" id="condensed_icons_jquery">
+                                    <!--<img id="condensed_icons_jquery" style="vertical-align: middle; margin: 0px 0 5px 0px;" src="img/Internet.png">-->
+                                </div>
+                                <div class="status_right">
+                                    <span class="status_right-top" id="netstat">Connected</span>
+                                    <span class="status_right-bottom" style="">Connection State</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!--system message-->
+                <fieldset class="cbi-section">
+                    <legend>Device Info</legend><span class="panel-title">Device Info</span>
+                    <table style="width: 50%; float:left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">Product Name ：</td><td>LTE ROUTER</td></tr>
+                        <tr><td width="35%">Product Model ：</td><td id="product_model"></td></tr>
+                        <tr><td width="35%">Hardware Version ：</td><td id="mb_hw_ver"></td></tr>
+                        <tr><td width="35%">LTE Module FW Version ：</td><td id="lte_fw"></td></tr>
+                        <tr><td width="35%">LTE Connection Time ：</td><td id="strLTETime"></td></tr>
+
+
+                        <!--<tr><td width="35%">U-boot Version ：</td><td id="uboot_ver"></td></tr>-->
+                        <!--<tr><td width="35%">LTE Support Bands ：</td><td id="strLteBand"></td></tr>-->
+                        <!--<tr><td width="35%">Modem Chip Version ：</td><td id="modem_ver"></td></tr>-->
+                        </tbody>
+                    </table>
+                    <table style="width: 50%; float:right;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">Software Version ：</td><td id="fw_ver"></td></tr>
+                        <tr><td width="35%">Software Build Time ：</td><td id="built_tm"></td></tr>
+                        <tr><td width="35%">SN ：</td><td id="mb_sn"></td></tr>
+                        <tr><td width="35%">IMEI ：</td><td id="imeistr"></td></tr>
+
+                        <!--<tr><td width="35%">Main Board MAC ：</td><td id="idu_mac"></td></tr>-->
+                        <!--<tr><td width="35%">LTE Status ：</td><td id="lte_status"></td></tr>-->
+                        <tr><td width="35%">System Up Time ：</td><td id="strUpTime"></td></tr>
+                        <!--<tr><td width="35%">NTP Status ：</td><td id="strNTP"></td></tr>-->
+                        </tbody></table>
+                </fieldset>
+
+                <!--lteStatus-->
+                <fieldset class="cbi-section">
+                    <legend>LTE Status</legend><span class="panel-title">LTE Status</span>
+                    <table style="width: 30%; float: left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">USIM ：</td><td id="USIM">No USIM Card.</td></tr>
+                        <tr><td width="35%">IMSI ：</td><td id="interIMSI">N/A</td></tr>
+                        <tr><td width="35%">PLMN ：</td><td id="interPLMN">NONE</td></tr>
+                        <!--<tr><td width="35%">Service Status ：</td><td id="Status_Service"></td></tr>-->
+                        <tr><td width="35%">PCI ：</td><td id="interpci">N/A</td></tr>
+                        <tr><td width="35%">Cell ID ：</td><td id="interCellid">NONE</td></tr>
+                        <tr><td width="35%">eNB ID ：</td><td id="intereNBid">NONE</td></tr>
+                        <tr><td width="35%">EARFCN ：</td><td id="interEARFCN">NONE</td></tr>
+                        <tr><td width="35%">Band ：</td><td id="interBand">NONE</td></tr>
+                        <tr><td width="35%">Bandwidth(MHz) ：</td><td id="interBandwidth">NONE</td></tr>
+                        <tr><td width="35%">CINR ：</td><td id="intercinr">NONE</td></tr>
+                        <!--<tr><td width="35%">Cell ID ：</td><td id="interCellid"></td></tr>-->
+                        </tbody></table>
+                    <table style="width: 30%; float: left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">DL Frequency(MHz) ：</td><td id="interFrequency">NONE</td></tr>
+                        <tr><td width="35%">UL Frequency(MHz) ：</td><td id="interULFrequency">NONE</td></tr>
+                        <tr><td width="35%">RSSI(dBm) ：</td><td id="interrssi">NONE</td></tr>
+                        <!--<tr><td width="35%">RSRP(dBm) ：</td><td id="interrsrp"></td></tr>-->
+                        <tr><td width="35%">RSRQ(dB) ：</td><td id="interrsrq">NONE</td></tr>
+                        <tr><td width="35%">SINR(dB) ：</td><td id="intersinr">NONE</td></tr>
+                        <!--<tr><td width="35%">CQI1 ：</td><td id="intercqi1">NONE</td></tr>-->
+                        <!--<tr><td width="35%">CQI2 ：</td><td id="intercqi2">NONE</td></tr>-->
+                        <tr><td width="35%">CQI ：</td><td id="intercqi">NONE</td></tr>
+                        <tr><td width="35%">TXPWR(dBm) ：</td><td id="intertxpwr">NONE</td></tr>
+                        <tr><td width="35%">Roam ：</td><td id="Status_Roam">NONE</td></tr>
+                        <tr><td width="35%">RRC State ：</td><td id="Status_RRC">NONE</td></tr>
+                        </tbody></table>
+                    <!--lte signal strength-->
+                    <div style="width: 440px; float: left; background: #fff;margin-left: 10px;">
+                        <div style="box-shadow: 0 0 2px 0 rgba(0, 0, 0, .35), 0 0 2px 0 rgba(0, 0, 0, .12); border-radius: 8px;padding-top: 20px;padding-left: 15px;padding-bottom: 8px;">
+                            <div style="overflow: hidden;height: 40px;">
+                                <div style="float: left;"><label>RSRP1<img id="rsrp_icons0" style="vertical-align: middle; margin: 0 0.5rem" src="img/RSRP9.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp1">-102.5 dBm</span></p>
+                            </div>
+                            <div style="overflow: hidden;height: 40px;">
+                                <div style="float: left;"><label>RSRP2<img id="rsrp_icons1" style="vertical-align: middle; margin: 0 0.5rem" src="img/RSRP9.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp2">-100.1 dBm</span></p>
+                            </div>
+                            <div style="overflow: hidden;height: 40px;" id="RSRP3_out">
+                                <div style="float: left;"><label>RSRP3<img id="rsrp_icons2" style="vertical-align: middle; margin: 0 0.5rem;" src="img/RSRP9.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp3">-102.5 dBm</span></p>
+                            </div>
+                            <div style="overflow: hidden;height: 40px;" id="RSRP4_out">
+                                <div style="float: left"><label style="float: left;">RSRP4<img id="rsrp_icons3" style="vertical-align: middle; margin: 0 0.5rem;" src="img/RSRP9.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp4">-100.1 dBm</span></p>
+                            </div>
+                            <div class="cbi-value" style="margin: 0px 0 0px 0;">
+                                <input type="button" class="cbi-button cbi-button-edit" style="width:200px;background-color: #4c4d4f;color: #ffbc00;height: 35px;border-radius: 3px;cursor: pointer;margin-left: 87px;"  title="Singal screen" value="Signal Screen" id="SingalScreen" size="0">
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!--Rate statistics-->
+                <fieldset style="clear: both;" id="sigle-apn-wan">
+                    <fieldset class="cbi-section" style="float: left;">
+                        <legend>Throughput Statistics</legend><span class="panel-title">Throughput Statistics</span>
+                        <div style="text-align: center;">
+                            <div style="width: 100%; background-color: #fff;">
+                                <div style="width:100%; height:260px; border:1px solid #000000; background-color:#FFFFFF">
+                                    <svg id="bwsvg" width="100%" height="100%" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                                        <line x1="0" y1="25%" x2="100%" y2="25%" style="stroke:black;stroke-width:0.1" />
+                                        <text id="label_75" x="20" y="24%" style="fill:#999999; font-size:9pt"> </text>
+
+                                        <line x1="0" y1="50%" x2="100%" y2="50%" style="stroke:black;stroke-width:0.1" />
+                                        <text id="label_50" x="20" y="49%" style="fill:#999999; font-size:9pt"> </text>
+
+                                        <line x1="0" y1="75%" x2="100%" y2="75%" style="stroke:black;stroke-width:0.1" />
+                                        <text id="label_25" x="20" y="74%" style="fill:#999999; font-size:9pt"> </text>
+
+                                        <polyline id="rx" points="" style="fill:blue;fill-opacity:0.4;stroke:blue;stroke-width:1" />
+                                        <polyline id="tx" points="" style="fill:green;fill-opacity:0.4;stroke:green;stroke-width:1" />
+                                    </svg>
+                                </div>
+
+                                <!--<embed id="bwsvg" style="width:100%; height:260px; border:1px solid #000000; background-color:#FFFFFF" src="data/bandwidth.svg">-->
+
+                            <div style="text-align:right;"><small id="scale">(5 minute window, 3 second interval)</small></div>
+                            <br>
+
+                            <table style="table-layout:fixed" cellspacing="5">
+                            <tbody><tr>
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong style="border-bottom:2px solid blue">DL:</strong></td>
+                            <td id="rx_bw_cur" style="text-align:left;">0 kbit/s<br>(0 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Average:</strong></td>
+                            <td id="rx_bw_avg" style="text-align:left;">0 kbit/s<br>(0 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Peak:</strong></td>
+                            <td id="rx_bw_peak" style="text-align:left;">0.3 kbit/s<br>(0.04 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Sum:</strong></td>
+                            <td id="rx_bw_sum" style="text-align:left;">11.4 KB<br>182 PKG</td>
+                            </tr>
+                            <tr>
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong style="border-bottom:2px solid green">UL:</strong></td>
+                            <td id="tx_bw_cur" style="text-align:left;">0 kbit/s<br>(0 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Average:</strong></td>
+                            <td id="tx_bw_avg" style="text-align:left;">0.03 kbit/s<br>(0 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Peak:</strong></td>
+                            <td id="tx_bw_peak" style="text-align:left;">0.44 kbit/s<br>(0.06 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Sum:</strong></td>
+                            <td id="tx_bw_sum" style="text-align:left;">34.36 KB<br>333 PKG</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                        </div>
+                    </fieldset>
+                </fieldset>
+
+                <!--Device status-->
+                <!--<fieldset class="cbi-section">-->
+                    <!--<legend>Device Info</legend><span class="panel-title">Internet Status</span>-->
+                    <!--<div id="Bridge1Headline" class="sub_title">Bridge 1 Status</div>-->
+                    <!--<table style="width: 50%;float: left;">-->
+                        <!--<tbody class="gray_tbody">-->
+                        <!--&lt;!&ndash;<tr><td width="35%">Connection Status ：</td><td id="ConnectedStatusStr"></td></tr>&ndash;&gt;-->
+                        <!--<div id="IPv4Info">-->
+                            <!--<tr><td width="35%">IPv4 Address ：</td><td id="getWanIp"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Primary DNS ：</td><td id="getDns1"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Secondary DNS ：</td><td id="getDns2"></td></tr>-->
+                        <!--</div>-->
+                        <!--</tbody>-->
+                    <!--</table>-->
+                    <!--<table style="width: 50%;float: right;">-->
+                        <!--<tbody class="gray_tbody">-->
+                        <!--<div id="IPv6Info">-->
+                            <!--<tr><td width="35%">IPv6 Address ：</td><td id="getWanIpv6" style="text-transform:lowercase;"></td></tr>-->
+                            <!--<tr><td width="35%">IPv6 Primary DNS ：</td><td id="getDns3"></td></tr>-->
+                            <!--<tr><td width="35%">IPv6 Secondary DNS ：</td><td id="getDns4"></td></tr>-->
+                        <!--</div>-->
+
+                        <!--</tbody>-->
+                    <!--</table>-->
+
+                    <!--<div id="BridgeIPInfo">-->
+                        <!--<div class="sub_title">Bridge 2 Status</div>-->
+                        <!--<table style="width: 50%;float: left;">-->
+                            <!--<tbody class="gray_tbody">-->
+                            <!--<tr><td width="35%">Connection Status ：</td><td id="bridge_ConnectedStatusStr"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Address ：</td><td id="bridge_getWanIp"></td></tr>-->
+                            <!--</tbody>-->
+                        <!--</table>-->
+                        <!--<table style="width: 50%;float: right;">-->
+                            <!--<tbody class="gray_tbody">-->
+                            <!--<tr><td width="35%">IPv4 Primary DNS ：</td><td id="bridge_getDns1"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Secondary DNS ：</td><td id="bridge_getDns2"></td></tr>-->
+                            <!--</tbody>-->
+                        <!--</table>-->
+                    <!--</div>-->
+
+                <!--</fieldset>-->
+
+                <fieldset class="cbi-section" id="apn_out">
+                    <!--<span class="panel-title">APN</span>-->
+                    <!--<table style="width: 50%;float: left;">-->
+                        <!--<tbody class="gray_tbody">-->
+                            <!--<tr><td width="35%">Profile Name ：</td><td></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Address ：</td><td></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Primary DNS ：</td><td></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Secondary DNS ：</td><td></td></tr>-->
+                        <!--</tbody>-->
+                    <!--</table>-->
+                    <!--<table style="width: 50%;float: right;">-->
+                        <!--<tbody class="gray_tbody">-->
+                            <!--<tr><td width="35%">IPv6 Address ：</td><td></td></tr>-->
+                            <!--<tr><td width="35%">IPv6 Primary DNS ：</td><td></td></tr>-->
+                            <!--<tr><td width="35%">IPv6 Secondary DNS ：</td><td></td></tr>-->
+                            <!--<tr><td width="35%" style="color: transparent">I</td><td style="color: transparent">D</td></tr>-->
+                        <!--</tbody>-->
+                    <!--</table>-->
+                </fieldset>
+
+                <fieldset class="cbi-section">
+                    <legend>Device Info</legend><span class="panel-title">LAN Status</span>
+                    <table style="width: 50%; float: left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">IPv4 Address ：</td><td id="getLanIp"></td></tr>
+                        <tr><td width="35%">IPv4 Netmask ：</td><td id="getLanMask"></td></tr>
+                        <tr><td width="35%">IPv4 MAC Address ：</td><td id="getLanMac"></td></tr>
+                        </tbody>
+                    </table>
+
+                    <table style="width: 50%; float: right;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">IPv6 Address ：</td><td id="getLanIpv6"></td></tr>
+                        <tr id="bridge1"><td width="35%">IPv6 Prefix ：</td><td id="getLanIpv6Prefix"></td></tr>
+                        <tr id="bridge2"><td width="35%">Ipv6 Prefix Len ：</td><td id="getLanIpv6PrefixLen"></td></tr>
+                        </tbody>
+                    </table>
+                </fieldset>
+
+                <!--dhcp cient list-->
+                <fieldset class="cbi-section" style="clear: both;">
+                    <legend>Devices List</legend><span class="panel-title">Devices List</span>
+                    <table id="dhcpclilisttable" width="100%" cellspacing="10">
+                    </table>
+                </fieldset>
+
+            </div>
+        </div>
+    </div>
+    <div id="footer"></div>
+
+    <!--Signal Screen-->
+    <div class="signal_screen" id="signal_screen">
+        <div style="background: #fff;height: 413px;margin-top: -205px;" class="signal_screen_inside">
+            <div class="close_btn" id="close_btn"><img src="img/close1.png"></div>
+            <div class="out_side" style="height: 22rem;">
+                <div class="cbi-value" style="margin: 2rem 0 0 0;">
+                    <label>RSRP1<img id="enlarger_rsrp_icons0" style="vertical-align: middle; margin: 0 0.5rem" src="img/RSRP9.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp1">-102.5 dBm</span></p>
+                </div>
+                <div class="cbi-value" style="margin: 0px 0 0px 0;">
+                    <label>RSRP2<img id="enlarger_rsrp_icons1" style="vertical-align: middle; margin: 0 0.5rem" src="img/RSRP9.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp2">-100.1 dBm</span></p>
+                </div>
+
+                <div class="cbi-value" style="margin: 0px 0 0px 0;" id="RSRP3_shade">
+                    <label>RSRP3<img id="enlarger_rsrp_icons2" style="vertical-align: middle; margin: 0 0.5rem" src="img/RSRP9.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp3">-100.1 dBm</span></p>
+                </div>
+                <div class="cbi-value" style="margin: 0px 0 0px 0;" id="RSRP4_shade">
+                    <label>RSRP4<img id="enlarger_rsrp_icons3" style="vertical-align: middle; margin: 0 0.5rem" src="img/RSRP9.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp4">-100.1 dBm</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<script type="text/javascript">
+
+    //Get signal, start network
+    var page_name = document.getElementsByName('page')[0].content;
+    var lastPD = -1;
+    var beforePD = -1;
+    var All_locationEnable = 0;
+    var lan_ip;
+    var icon_timer;
+    var icon_retry=0;
+    function getLteStatusIcons()
+    {
+        if(page_name == 'reboot' || page_name == 'Login')
+            XHRGet(LteStatusIconsHandle, "./cgi-bin/topicons.cgi?Command=getTopIcons", true);
+        else
+            XHRGet(LteStatusIconsHandle, "./cgi-bin/topicons.cgi?Command=getTopIcons", true);
+    }
+
+    function LteStatusIconsHandle(xmlDoc)
+    {
+        var infolist = xmlDoc.getElementsByTagName("topIcons");
+        if (infolist){
+            info=infolist.item(0);
+            var usimData = getDataFromTag(info, "PinData");
+            var SigalData = getDataFromTag(info, "SigalData");
+            var lte_status = getDataFromTag(info, "lte_status");
+            var lte_bridge_status = getDataFromTag(info, "lte_bridge_status");
+            var roamData = getDataFromTag(info, "RoamData");
+            var noSimstate = getDataFromTag(info,"NoSimState");
+            var firstPD = getDataFromTag(info,"FirstPD");
+            var emmData = getDataFromTag(info,"EmmData");
+            var SigalMap = getDataFromTag(info,"SigalMap");
+            var tmpAry = SigalMap.split(",");
+            var ledcnt = tmpAry[0];
+
+            lan_ip=getDataFromTag(info,"lan_ip");
+            if(firstPD != lastPD){
+                beforePD = lastPD;
+                lastPD = firstPD;
+            }
+            if(icon_retry > 0)
+            {
+                icon_retry=0;
+                clearInterval(icon_timer);
+                icon_timer=setInterval("getLteStatusIcons();",10000);
+            }
+            var sim_state = usimData;
+
+            $('#status_icons_jquery').empty();
+//            $('#condensed_icons_jquery').empty();
+            $('#quality').empty();
+//            $('#netstat').empty();
+
+            if(sim_state == "0" || sim_state == "-1")
+            {
+                Show_Text('USIM',icon_usim_text[0]);
+                if(ledcnt == "3"){
+                    Show_Icon('status_icons_jquery',icon_rssi[0]);
+                    Show_Text("quality",icon_rssi_text[0]);
+                }
+                if(ledcnt == "5"){
+                    Show_Icon('status_icons_jquery',icon_rssi_5_SG[0]);
+                    Show_Text("quality",icon_rssi_5_SG_text[0]);
+                }
+
+//                Show_Icon('condensed_icons_jquery',icon_internet[0]);
+//                Show_Text("netstat",icon_internet_text[0]);
+
+                if(noSimstate == 0){
+                    if(page_name.match("Login") == null){
+                        if(page_name.match("pin_management") == null){
+                            if(firstPD == 0 && lastPD == 0 && beforePD == -1){
+                                if(All_locationEnable == 1){
+                                    window.location.href = 'pin_management.html';
+                                }
+                            }
+                        }
+                    }
+                }
+
+                return;
+            }
+
+            if(sim_state == "10")
+            {
+                //Show_Icon('icon_area',icon_usim[11]);
+                Show_Text('USIM',icon_usim_text[11]);
+                if(ledcnt == "3"){
+                    Show_Icon('status_icons_jquery',icon_rssi[0]);
+                    Show_Text("quality",icon_rssi_text[0]);
+                }
+                if(ledcnt == "5"){
+                    Show_Icon('status_icons_jquery',icon_rssi_5_SG[0]);
+                    Show_Text("quality",icon_rssi_5_SG_text[0]);
+                }
+//                Show_Icon('condensed_icons_jquery',icon_internet[0]);
+//                Show_Text("netstat",icon_internet_text[0]);
+                return;
+            }
+
+            if(usimData=="" || usimData == undefined || usimData == null){
+            }else{
+
+                if(sim_state == "0" || sim_state == "-1"){
+                    //Show_Icon('icon_area',icon_usim[0]);
+                    Show_Text('USIM',icon_usim_text[0]);
+                    if(page_name.match("Login") == null){
+                        if(page_name.match("pin_management") == null){
+                            if(firstPD == 0 && lastPD == 0 && beforePD == -1){
+                                if(All_locationEnable == 1){
+                                    window.location.href = 'pin_management.html';
+                                }
+                            }
+                        }
+                    }
+                }else if(sim_state=="2"){
+                    //Show_Icon('icon_area',icon_usim[1]);
+                    //Show_Text('USIM',icon_usim_text[1]);
+                    Show_Text('USIM','Available');
+                }else if(sim_state=="1"){
+                    //Show_Icon('icon_area',icon_usim[2]);
+                    Show_Text('USIM',icon_usim_text[2]);
+                    if(page_name.match("Login") == null){
+                        if(page_name.match("pin_management") == null){
+                            if(firstPD == 0 && lastPD == 0 && beforePD == -1){
+                                if(All_locationEnable == 1){
+                                    window.location.href = 'pin_management.html';
+                                }
+                            }
+                        }
+                    }
+                }else if(sim_state=="5"){
+                    //Show_Icon('icon_area',icon_usim[3]);
+                    Show_Text('USIM',icon_usim_text[3]);
+                }else if(sim_state=="6"){
+                    //Show_Icon('icon_area',icon_usim[4]);
+                    Show_Text('USIM',icon_usim_text[4]);
+                }else if(sim_state=="3"){
+                    // Show_Icon('icon_area',icon_usim[5]);
+                    //Show_Text('USIM',icon_usim_text[5]);
+                    Show_Text('USIM','Available');
+                }else if(sim_state=="4"){
+                    //Show_Icon('icon_area',icon_usim[6]);
+                    Show_Text('USIM',icon_usim_text[6]);
+                    if(page_name.match("Login") == null){
+                        if(page_name.match("pin_management") == null){
+                            if(firstPD == 0 && lastPD == 0 && beforePD == -1){
+                                if(All_locationEnable == 1){
+                                    window.location.href = 'pin_management.html';
+                                }
+                            }
+                        }
+                    }
+
+                }else if(sim_state=="7"){
+                    //Show_Icon('icon_area',icon_usim[8]);
+                    Show_Text('USIM',icon_usim_text[8]);
+                }else if(sim_state=="8"){
+                    // Show_Icon('icon_area',icon_usim[9]);
+                    Show_Text('USIM',icon_usim_text[9]);
+                    if(page_name.match("Login") == null){
+                        if(page_name.match("pin_management") == null){
+                            if(firstPD == 0 && lastPD == 0 && beforePD == -1){
+                                if(All_locationEnable == 1){
+                                    window.location.href = 'pin_management.html';
+                                }
+                            }
+                        }
+                    }
+                }else if(sim_state=="9"){
+                    //Show_Icon('icon_area',icon_usim[10]);
+                    Show_Text('USIM',icon_usim_text[10]);
+                }else if(sim_state=="10"){
+                    Show_Text('USIM',icon_usim_text[11]);
+                    //Show_Icon('icon_area',icon_usim[11]);
+                }else if(sim_state=="11"){
+                    // Show_Icon('icon_area',icon_usim[7]);
+                    Show_Text('USIM',icon_usim_text[7]);
+                }else{
+
+                }
+            }
+
+            if(SigalData == "" || SigalData == undefined || SigalData == null || SigalData > 7){
+                if(ledcnt == "3"){
+                    Show_Icon('status_icons_jquery',icon_rssi[0]);
+                    Show_Text("quality",icon_rssi_text[0]);
+                }
+                if(ledcnt == "5"){
+                    Show_Icon('status_icons_jquery',icon_rssi_5_SG[0]);
+                    Show_Text("quality",icon_rssi_5_SG_text[0]);
+                }
+            }else{
+                var ledAry = tmpAry[1].split("|");//3,1_2|3_4|5
+                if(SigalData == 0){
+                    if(emmData == "1" && lte_status == "4"){
+                        if(ledcnt == "3"){
+                            Show_Icon('status_icons_jquery',icon_rssi[7]);
+                            Show_Text("quality",icon_rssi_text[7]);
+                        }
+                        if(ledcnt == "5"){
+                            Show_Icon('status_icons_jquery',icon_rssi_5_SG[7]);
+                            Show_Text("quality",icon_rssi_5_SG_text[7]);
+                        }
+                    }else{
+                        if(ledcnt == "3"){
+                            Show_Icon('status_icons_jquery',icon_rssi[0]);
+                            Show_Text("quality",icon_rssi_text[0]);
+                        }
+                        if(ledcnt == "5"){
+                            Show_Icon('status_icons_jquery',icon_rssi_5_SG[0]);
+                            Show_Text("quality",icon_rssi_5_SG_text[0]);
+                        }
+                    }
+                }else{
+                    var isBreak = false;
+                    for(var i = 0 ;i < ledAry.length;i++){
+                        var sigalAry = ledAry[i].split("_");
+                        for(var j = 0;j < sigalAry.length;j++){
+                            var tmp_sigal = sigalAry[j];
+                            if(tmp_sigal == SigalData){
+                                if(ledcnt == "3"){
+                                    Show_Icon('status_icons_jquery',icon_rssi[i+1]);
+                                    Show_Text("quality",icon_rssi_text[i+1]);
+                                }
+                                if(ledcnt == "5"){
+                                    Show_Icon('status_icons_jquery',icon_rssi_5_SG[i+1]);
+                                    Show_Text("quality",icon_rssi_5_SG_text[i+1]);
+                                }
+                                isBreak = true;
+                                break;
+                            }
+                        }
+                        if(isBreak){
+                            break;
+                        }
+                    }
+                }
+            }
+
+            if(lte_status == "" || lte_status == undefined || lte_status == null){
+//                Show_Icon('condensed_icons_jquery',icon_internet[0]);
+//                Show_Text("netstat",icon_internet_text[0]);
+            }else{
+                if(SigalData == 0){
+                    if(emmData == "1" && lte_status == "3"){
+//                        Show_Icon('condensed_icons_jquery',icon_internet[2]);
+//                        Show_Text("netstat",icon_internet_text[2]);
+                    }else{
+//                        Show_Icon('condensed_icons_jquery',icon_internet[0]);
+//                        Show_Text("netstat",icon_internet_text[0]);
+                    }
+                }else{
+                    var wan_state = lte_status;
+                    var bridge_state = lte_bridge_status;
+                    if((wan_state == "3")||(bridge_state == "3")){
+//                        Show_Icon('condensed_icons_jquery',icon_internet[2]);
+//                        Show_Text("netstat",icon_internet_text[2]);
+                    }else if((wan_state == "2")||(bridge_state == "2")){
+//                        Show_Icon('condensed_icons_jquery',icon_internet[1]);
+//                        Show_Text("netstat",icon_internet_text[1]);
+                    }else if((wan_state == "1")||(bridge_state == "1")){
+//                        Show_Icon('condensed_icons_jquery',icon_internet[0]);
+//                        Show_Text("netstat",icon_internet_text[0]);
+                    }else{
+
+                    }
+                }
+            }
+
+            if(roamData != "2" || roamData != 2){
+                if(roamData == "" || roamData == undefined || roamData == null){
+                }else{
+                    var lte_roam_state = roamData;
+                    if(lte_roam_state == "1"){
+                        //Show_Icon('icon_area',icon_roam[0]);
+                    }else if(lte_roam_state == "3"){
+                        //Show_Icon('icon_area',icon_roam[1]);
+                    }else if(lte_roam_state == "4"){
+                        //Show_Icon('icon_area',icon_roam[3]);
+                    }else{
+
+                    }
+
+                }
+            }
+
+        }
+    }
+
+    function timeout_handler()
+    {}
+
+    function icon_timeout_handler()
+    {
+        icon_retry++;
+        if(icon_retry > 5)
+        {
+            clearInterval(icon_timer);
+        }
+    }
+    //Get signal, end network
+
+    //System information starts
+    function sysinfoHandle(xmlDoc){
+        var uboot_ver, fw_ver, built_tm, info;
+        var strUpTime,lte_fw,mb_hw_ver,modem_ver,mb_sn,product_model;
+        var idu_mac,imeistr,lte_status,lte_data_uptime,lte_code_type;
+        var platform, lte_band;
+        var NTPMode,NTPState,ltetime;
+        ntpinfoHandle(xmlDoc);
+        var infolist = xmlDoc.getElementsByTagName("sysinfo");
+        if (infolist){
+            info=infolist.item(0);
+//                uboot_ver = getDataFromTag(info, "uboot_ver");
+            fw_ver = getDataFromTag(info, "fw_ver");
+            built_tm = getDataFromTag(info, "built_tm");
+            strUpTime = getDataFromTag(info,"uptime");
+            lte_fw = getDataFromTag(info,"lte_fw");
+            product_model = getDataFromTag(info,"product_model");
+            mb_hw_ver = getDataFromTag(info,"mb_hw_ver");
+//                idu_mac = '\u202d' + getDataFromTag(info,"idu_mac") + '\u202c';
+            lte_status = getDataFromTag(info,"lte_status");
+//                modem_ver = getDataFromTag(info,"modem_ver")
+            mb_sn = getDataFromTag(info,"mb_sn");
+            imeistr = getDataFromTag(info,"imestr");
+            ltetime = getDataFromTag(info,"lte_up_time");
+            lte_data_uptime = getDataFromTag(info,"lte_data_up_time");
+            lte_code_type =  getDataFromTag(info,"lte_code_type");
+            platform =  getDataFromTag(info,"PLATFORM");
+            lte_band =  getDataFromTag(info,"NVM_BAND_SUPPORT");
+
+//                $("#uboot_ver").html(chkDataExist(uboot_ver));
+            $("#fw_ver").html(chkDataExist(fw_ver));
+            $("#built_tm").html(chkDataExist(built_tm));
+
+            var gotTime = chkDataExist(strUpTime);
+            var lteTime = chkDataExist(ltetime);
+
+            var wait_trans_xml_count = 0;
+            var wait_trans_file = setInterval(function(){
+                if(!trans_xml)
+                {
+                    if(wait_trans_xml_count > 100)
+                        window.location.reload(ture);
+                    wait_trans_xml_count++;
+                }
+                else
+                {
+                    clearInterval(wait_trans_file);
+                    gotTime = gotTime.replace('days',TT('days')).replace('day',TT('day'));
+                    gotTime = gotTime.replace('hours',TT('hours')).replace('hour',TT('hour'));
+
+                    if(gotTime.match("mins"))
+                        gotTime = gotTime.replace('mins',TT('mins'));
+                    else
+                        gotTime = gotTime.replace('min',TT('min'));
+
+                    if(gotTime.match("secs"))
+                        gotTime = gotTime.replace('secs',TT('secs'));
+                    else
+                        gotTime = gotTime.replace('sec',TT('sec'));
+
+                        $("#strUpTime").html(gotTime);
+
+
+
+                    lteTime = lteTime.replace('days',TT('days')).replace('day',TT('day'));
+                    lteTime = lteTime.replace('hours',TT('hours')).replace('hour',TT('hour'));
+
+                    if(lteTime.match("mins"))
+                        lteTime = lteTime.replace('mins',TT('mins'));
+                    else
+                        lteTime = lteTime.replace('min',TT('min'));
+
+                    if(lteTime.match("secs"))
+                        lteTime = lteTime.replace('secs',TT('secs'));
+                    else
+                        lteTime = lteTime.replace('sec',TT('sec'));
+
+                    $("#strLTETime").html(lteTime);
+                }
+            },100);
+
+            $("#mb_hw_ver").html(chkDataExist(mb_hw_ver));
+//                $("#idu_mac").html(chkDataExist(idu_mac));
+            $("#lte_status").html(TT(chkDataExist(lte_status)));
+
+            $("#lte_fw").html(chkDataExist(lte_fw));
+            $("#product_model").html(chkDataExist(product_model));
+//                $("#modem_ver").html(chkDataExist(modem_ver));
+            $("#mb_sn").html(chkDataExist(mb_sn));
+            $("#imeistr").html(chkDataExist(imeistr));
+
+//                var splitAry = lte_band.split(",");
+//                var str = platform + " ";
+//                for (var i = 0; i < splitAry.length; i++) {
+//                    str += "B" + splitAry[i];
+//                    if (i != (splitAry.length - 1))
+//                        str += "/";
+//                }
+//
+//                $("#strLteBand").html(str);
+        }
+        else{
+            alert("Invalid xml. Fail to parsing");
+        }
+    }
+
+    //Check whether the language document has been acquired
+    function chkDataExist(msg)
+    {
+        if(msg == "" || msg == undefined || msg == null){
+            return "N/A";
+        }
+        return msg;
+    }
+
+    var sec = 0;
+    var timerID = null;
+    //Initialize system information, get system information every 3 seconds
+    function sysinfoSetting(){
+        XHRGet(sysinfoHandle, "./cgi-bin/systeminfo.cgi?Command=GetSetting", true);
+        timerID = setInterval("nextTimerAction();",10000);
+    }
+
+    //get system information every 3 seconds
+    function nextTimerAction()
+    {
+        if(timerID == null || timerID == 0){
+            clearInterval(timerID);
+            return;
+        }
+        XHRGet(sysinfoHandle, "./cgi-bin/systeminfo.cgi?Command=GetSetting", true);
+    }
+
+    //Separate treatment NTP Status
+    function ntpinfoHandle(xmlDoc){
+        var info;
+        var NTPMode,NTPState;
+        var infolist = xmlDoc.getElementsByTagName("ntp");
+        if (infolist){
+            info=infolist.item(0);
+            NTPMode = getDataFromTag(info, "ntpMode");
+            NTPState = getDataFromTag(info, "ntp_state");
+            if (NTPMode == 1)
+            {
+                $('#div_statusNTP').addClass('hidden');
+            }
+            else
+            {
+                $('#div_statusNTP').removeClass('hidden');
+                var output_text;
+                if (NTPState == 0) output_text = "Idle";
+                else if (NTPState == 1) output_text = "Updating";
+                else if (NTPState == 2) output_text = "Updated";
+                else if (NTPState == 3) output_text = "Time_Query_Failure";
+                else output_text = "Idle";
+//                    $("#strNTP").html(TT(output_text));
+            }
+        }
+    }
+    //End of system information
+	function showRsrp(value,index)
+	{
+		var rsrp_icons = "#rsrp_icons" + index
+		var rsrp_text = "#rsrp" + (index + 1);
+		var m=Number(value);
+		if (m >= -50 && m <= -40)
+		{
+        	$(rsrp_icons)[0].src="img/RSRP18.png";
+        } else if (m >= -60 && m < -50)
+        {
+            $(rsrp_icons)[0].src="img/RSRP16.png";
+        } else if (m >= -70 && m < -60)
+        {
+            $(rsrp_icons)[0].src="img/RSRP14.png";
+        } else if (m >= -80 && m < -70)
+        {
+            $(rsrp_icons)[0].src="img/RSRP13.png";
+        } else if (m >= -90 && m < -80)
+        {
+            $(rsrp_icons)[0].src="img/RSRP12.png";
+        } else if (m >= -100 && m < -90)
+        {
+            $(rsrp_icons)[0].src="img/RSRP11.png";
+        } else if (m >= -110 && m < -100)
+        {
+           $(rsrp_icons)[0].src="img/RSRP9.png";
+        } else if (m >= -120 && m < -110)
+        {
+           $(rsrp_icons)[0].src="img/RSRP6.png";
+        } else if (m >= -130 && m < -120)
+        {
+           $(rsrp_icons)[0].src="img/RSRP3.png";
+        } else if (m >= -140 && m < -130)
+        {
+           $(rsrp_icons)[0].src="img/RSRP1.png";
+        } else {
+           $(rsrp_icons)[0].src="img/RSRPEmpty.png";
+        }
+		$(rsrp_text)[0].innerText=m+" dBm";
+	}
+
+    function checkIsCA(info)
+    {
+        var sccPCI = getDataFromTag(info,"SCC_PCI");
+        if (sccPCI == "NONE"){
+            return false
+        }else
+            return true
+    }   
+    function showPCI(info,isCA)
+    {
+        var firstPCI = "interpci";
+        var firstVals = getDataFromTag(info,firstPCI);
+        if(firstVals == "65535")
+        {
+            $("#"+firstPCI).html("N/A");
+        }else{
+            if(isCA){
+                var secondVals = getDataFromTag(info,"SCC_PCI");
+                $("#"+firstPCI).html(chkDataExist(firstVals) + " / " + chkDataExist(secondVals))
+            }else{
+                $("#"+firstPCI).html(chkDataExist(firstVals))
+            }
+        }
+    }
+
+    function showEARFCN(info,isCA)
+    {
+        var firstEARFCN = "interEARFCN";
+        var firstVals = getDataFromTag(info,firstEARFCN);
+        if (firstVals != "NONE"){
+            if(isCA){
+               var secondVals = getDataFromTag(info,"SCC_EARFCN");
+               $("#"+firstEARFCN).html(chkDataExist(firstVals) + " / " + chkDataExist(secondVals))
+            }else{
+                $("#"+firstEARFCN).html(chkDataExist(firstVals))
+            }
+        } else {
+            $("#"+firstEARFCN).html(chkDataExist(firstVals))
+        }
+    }
+
+    function showBandWidth(info,isCA)
+    {
+        var firstBandWidth = "interBandwidth";
+        var firstVals = getDataFromTag(info,firstBandWidth);
+        if (firstVals != "NONE"){
+            if(isCA){
+                var secondVals = getDataFromTag(info,"SCC_BANDWIDTH");
+                $("#"+firstBandWidth).html(chkDataExist(TT(firstVals/1000)) + ' / ' + chkDataExist(TT(secondVals/1000)))
+            }else{
+                $("#"+firstBandWidth).html(chkDataExist(TT(firstVals/1000)))
+            }
+        }else {
+            $("#"+firstBandWidth).html(chkDataExist(firstVals));
+        }
+    }
+
+    function showCINR(info,isCA)
+    {
+        var firstCINR= "intercinr";
+        var firstVals = getDataFromTag(info,firstCINR);
+        if(firstVals != "NONE" && firstVals !="N/A"){
+            if(isCA){
+                var secondVals = getDataFromTag(info,"SCC_CINR");
+                var firstArray = firstVals.split("/");
+                var secondArray = secondVals.split("/");
+                var newVals = firstArray[0] + "/" + firstArray[1] + "/ " + secondArray[0] + " / " + secondArray[1];
+                $("#"+firstCINR).html(chkDataExist(newVals));
+            }else{
+                $("#"+firstCINR).html(chkDataExist(firstVals))
+            }
+        }else {
+            $("#"+firstCINR).html(chkDataExist(firstVals))
+        }
+    }
+    function showRSSI(info,isCA)
+    {
+        var firstRSSI = "interrssi";
+        var firstVals = getDataFromTag(info,firstRSSI);
+        if(firstVals != "NONE"){
+            if(isCA){
+                var secondVals = getDataFromTag(info,"SCC_RSSI");
+                var firstArray = firstVals.split("/");
+                var secondArray = secondVals.split("/");
+                var newVals = firstArray[0] + "/" + firstArray[1] + "/ " + secondArray[0] + " / " + secondArray[1];
+                $("#"+firstRSSI).html(chkDataExist(newVals));
+            }else{
+                $("#"+firstRSSI).html(chkDataExist(firstVals));
+            }      
+        } else {
+                $("#"+firstRSSI).html(chkDataExist(firstVals));
+        }
+    }
+    function showRSRQ(info,isCA)
+    {
+        var firstRSRQ = "interrsrq";
+        var firstVals = getDataFromTag(info,firstRSRQ);
+        if(firstVals != "NONE"){
+            if(isCA){
+                var secondVals = getDataFromTag(info,"SCC_RSRQ");        
+                var firstArray = firstVals.split("/");
+                var secondArray = secondVals.split("/");
+                var newVals = firstArray[0] + "/" + firstArray[1] + "/ " + secondArray[0] + " / " + secondArray[1];
+                $("#"+firstRSRQ).html(chkDataExist(newVals));
+            }else{
+                $("#"+firstRSRQ).html(chkDataExist(firstVals));
+            }
+        } else {
+            $("#"+firstRSRQ).html(chkDataExist(firstVals));
+        }
+    }
+
+    function showRSRP(info,isCA)
+    {
+        var interrsrp       =   getDataFromTag(info,"interrsrp");
+        if(interrsrp.indexOf("/")!=-1){ //, Split string
+            var packRSRP = interrsrp;
+            if(isCA){
+                var interSccRSRP 	=   getDataFromTag(info,"SCC_RSRP");
+                var firstArray = interrsrp.split("/");
+                var secondArray = interSccRSRP.split("/");
+                packRSRP = firstArray[0] + "/" + firstArray[1] + "/ " + secondArray[0] + " / " + secondArray[1];
+             }
+             var sprp_arr=packRSRP.split("/");
+             if(sprp_arr.length>2){
+                 $("#RSRP3_out").show();
+                 $("#RSRP4_out").show();
+                 if(sprp_arr[0]){
+                     showRsrp(sprp_arr[0],0);
+                 }
+                 if(sprp_arr[1]){
+                     showRsrp(sprp_arr[1],1);
+                 }
+                 if(sprp_arr[2]){
+                    showRsrp(sprp_arr[2],2);
+                 }
+                 if(sprp_arr[3]){
+                    showRsrp(sprp_arr[3],3);
+                }
+              }else{
+                 if(sprp_arr[0]){
+                    showRsrp(sprp_arr[0],0);
+                 }
+                 if(sprp_arr[1]){
+                    showRsrp(sprp_arr[1],1);
+                 }
+                 $("#RSRP3_out").hide();
+                 $("#RSRP4_out").hide();
+               }
+
+            }else{
+                $("#rsrp_icons0")[0].src="img/RSRPEmpty.png";
+                $("#rsrp_icons1")[0].src="img/RSRPEmpty.png";
+                $("#rsrp_icons2")[0].src="img/RSRPEmpty.png";
+                $("#rsrp_icons3")[0].src="img/RSRPEmpty.png";
+                $("#rsrp1")[0].innerText="0 dBm";
+                $("#rsrp2")[0].innerText="0 dBm";
+                $("#rsrp3")[0].innerText="0 dBm";
+                $("#rsrp4")[0].innerText="0 dBm";
+            }
+    }
+    //LTE start
+    var timerID1 = null;
+    function wirelessHandle(xmlDoc)
+    {
+        var infolist = xmlDoc.getElementsByTagName("wireless");
+        if (infolist){
+            info=infolist.item(0);
+            var ary = ["interPLMN", "interFrequency","intereNBid","interCellid","intersinr","interCellid","intertxpwr","Status_Roam","Status_RRC","interIMSI","intercqi","ue_state","interBand"];
+            for(var i = 0;i < ary.length;i++){
+                var key = ary[i];
+                var vals = getDataFromTag(info, key);
+                var str = "#"+key;
+                if(key == "Status_Roam"){
+                    $(str).html(chkDataExist(TT(vals)));
+                }else{
+                    if(key == "ue_state"){
+                        $('#netstat').html(chkDataExist(TT(vals)));
+                        if(chkDataExist(TT(vals))=="Connected"){
+                            Show_Icon('condensed_icons_jquery',icon_internet[2]);
+                        }else{
+                            Show_Icon('condensed_icons_jquery',icon_internet[0]);
+                        }
+                    }else {
+                        $(str).html(chkDataExist(vals));
+                    }
+                }
+            }
+            var isCA = checkIsCA(info);
+            showPCI(info,isCA);
+            showEARFCN(info,isCA);
+            showBandWidth(info,isCA);
+            showCINR(info,isCA);
+            showRSSI(info,isCA);
+            showRSRQ(info,isCA);
+            showRSRP(info,isCA);
+
+            var interFrequency = getDataFromTag(info, "interFrequency");
+            var interULFrequency =  getDataFromTag(info, "interULFrequency");
+            var interTDDFDD = getDataFromTag(info,"interTDDFDD");
+            if(interTDDFDD == "TDD"){
+                $("#interULFrequency").html(chkDataExist(interFrequency));
+            }
+            if(interTDDFDD == "FDD"){
+                if(interULFrequency != interFrequency ){
+                    $("#interULFrequency").html(chkDataExist(interULFrequency));
+                }
+            }
+            if(chkDataExist(interTDDFDD) == "N/A"){
+                $("#interULFrequency").html("N/A");
+            }
+        }
+    }
+
+    function init()
+    {
+        XHRGet(wirelessHandle, "./cgi-bin/wirelessstatus.cgi?Command=GetWireless", true);
+        timerID1 = setInterval("getWirelessData();",10000);
+    }
+
+    function getWirelessData()
+    {
+        if(timerID1 == null || timerID1 == 0){
+            clearInterval(timerID1);
+            return;
+        }
+        XHRGet(wirelessHandle, "./cgi-bin/wirelessstatus.cgi?Command=GetWireless", true);
+    }
+
+    $("#signal_screen").hide();
+    var timerIDJ=null;
+
+    function getWirelessData1()
+    {
+        if(timerIDJ == null || timerIDJ == 0){
+            clearInterval(timerIDJ);
+            return;
+        }
+        XHRGet(wirelessHandle1, "./cgi-bin/wirelessstatus.cgi?Command=GetWireless", true);
+    }
+
+    function wirelessHandle1(xmlDoc)
+    {
+        var infolist = xmlDoc.getElementsByTagName("wireless");
+        if (infolist){
+            info=infolist.item(0);
+            var isCA = checkIsCA(info);
+            var interrsrp=getDataFromTag(info,"interrsrp");
+            var packRSRP = interrsrp;
+            if(isCA){
+                var interSccRSRP 	=   getDataFromTag(info,"SCC_RSRP");
+                var firstArray = interrsrp.split("/");
+                var secondArray = interSccRSRP.split("/");
+                packRSRP = firstArray[0] + "/" + firstArray[1] + "/ " + secondArray[0] + " / " + secondArray[1];
+             }
+            //Show rsrp icon
+            //Judge if there is/Split string
+            if(packRSRP.indexOf("/")!=-1){//Split string
+                var sprp_arr=packRSRP.split("/");
+                if(sprp_arr.length>2){
+                    $("#RSRP3_shade").show();
+                    $("#RSRP4_shade").show();
+                    if(sprp_arr[0]){
+                        var m=Number(sprp_arr[0]);
+                        if (m >= -50 && m <= -40)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP18.png";
+                        } else if (m >= -60 && m < -50)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP16.png";
+                        } else if (m >= -70 && m < -60)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP14.png";
+                        } else if (m >= -80 && m < -70)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP13.png";
+                        } else if (m >= -90 && m < -80)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP12.png";
+                        } else if (m >= -100 && m < -90)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP11.png";
+                        } else if (m >= -110 && m < -100)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP9.png";
+                        } else if (m >= -120 && m < -110)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP6.png";
+                        } else if (m >= -130 && m < -120)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP3.png";
+                        } else if (m >= -140 && m < -130)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP1.png";
+                        } else {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRPEmpty.png";
+                        }
+                        $("#enlarger_rsrp1")[0].innerText=m+" dBm";
+                    }
+                    if(sprp_arr[1]){
+                        var n=Number(sprp_arr[1]);
+                        if (n >= -50 && n <= -40)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP18.png";
+                        } else if (n >= -60 && n < -50)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP16.png";
+                        } else if (n >= -70 && n < -60)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP14.png";
+                        } else if (n >= -80 && n < -70)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP13.png";
+                        } else if (n >= -90 && n < -80)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP12.png";
+                        } else if (n >= -100 && n < -90)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP11.png";
+                        } else if (n >= -110 && n < -100)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP9.png";
+                        } else if (n >= -120 && n < -110)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP6.png";
+                        } else if (n >= -130 && n < -120)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP3.png";
+                        } else if (n >= -140 && n < -130)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP1.png";
+                        } else {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRPEmpty.png";
+                        }
+                        $("#enlarger_rsrp2")[0].innerText=n+" dBm";
+                    }
+                    if(sprp_arr[2]){
+                        var n=Number(sprp_arr[2]);
+                        if (n >= -50 && n <= -40)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP18.png";
+                        } else if (n >= -60 && n < -50)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP16.png";
+                        } else if (n >= -70 && n < -60)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP14.png";
+                        } else if (n >= -80 && n < -70)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP13.png";
+                        } else if (n >= -90 && n < -80)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP12.png";
+                        } else if (n >= -100 && n < -90)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP11.png";
+                        } else if (n >= -110 && n < -100)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP9.png";
+                        } else if (n >= -120 && n < -110)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP6.png";
+                        } else if (n >= -130 && n < -120)
+                        {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRP3.png";
+                        } else if (n >= -140 && n < -130)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP1.png";
+                        } else {
+                            $("#enlarger_rsrp_icons2")[0].src="img/RSRPEmpty.png";
+                        }
+                        $("#enlarger_rsrp3")[0].innerText=n+" dBm";
+                    }
+                    if(sprp_arr[3]){
+                        var n=Number(sprp_arr[3]);
+                        if (n >= -50 && n <= -40)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP18.png";
+                        } else if (n >= -60 && n < -50)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP16.png";
+                        } else if (n >= -70 && n < -60)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP14.png";
+                        } else if (n >= -80 && n < -70)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP13.png";
+                        } else if (n >= -90 && n < -80)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP12.png";
+                        } else if (n >= -100 && n < -90)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP11.png";
+                        } else if (n >= -110 && n < -100)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP9.png";
+                        } else if (n >= -120 && n < -110)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP6.png";
+                        } else if (n >= -130 && n < -120)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP3.png";
+                        } else if (n >= -140 && n < -130)
+                        {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRP1.png";
+                        } else {
+                            $("#enlarger_rsrp_icons3")[0].src="img/RSRPEmpty.png";
+                        }
+                        $("#enlarger_rsrp4")[0].innerText=n+" dBm";
+                    }
+                }else{
+                    $("#RSRP3_shade").hide();
+                    $("#RSRP4_shade").hide();
+                    if(sprp_arr[0]){
+                        var m=Number(sprp_arr[0]);
+                        if (m >= -50 && m <= -40)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP18.png";
+                        } else if (m >= -60 && m < -50)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP16.png";
+                        } else if (m >= -70 && m < -60)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP14.png";
+                        } else if (m >= -80 && m < -70)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP13.png";
+                        } else if (m >= -90 && m < -80)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP12.png";
+                        } else if (m >= -100 && m < -90)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP11.png";
+                        } else if (m >= -110 && m < -100)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP9.png";
+                        } else if (m >= -120 && m < -110)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP6.png";
+                        } else if (m >= -130 && m < -120)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP3.png";
+                        } else if (m >= -140 && m < -130)
+                        {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRP1.png";
+                        } else {
+                            $("#enlarger_rsrp_icons0")[0].src="img/RSRPEmpty.png";
+                        }
+                        $("#enlarger_rsrp1")[0].innerText=m+" dBm";
+                    }
+                    if(sprp_arr[1]){
+                        var n=Number(sprp_arr[1]);
+                        if (n >= -50 && n <= -40)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP18.png";
+                        } else if (n >= -60 && n < -50)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP16.png";
+                        } else if (n >= -70 && n < -60)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP14.png";
+                        } else if (n >= -80 && n < -70)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP13.png";
+                        } else if (n >= -90 && n < -80)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP12.png";
+                        } else if (n >= -100 && n < -90)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP11.png";
+                        } else if (n >= -110 && n < -100)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP9.png";
+                        } else if (n >= -120 && n < -110)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP6.png";
+                        } else if (n >= -130 && n < -120)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP3.png";
+                        } else if (n >= -140 && n < -130)
+                        {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRP1.png";
+                        } else {
+                            $("#enlarger_rsrp_icons1")[0].src="img/RSRPEmpty.png";
+                        }
+                        $("#enlarger_rsrp2")[0].innerText=n+" dBm";
+                    }
+                }
+            }else{//Show empty pictures
+                $("#enlarger_rsrp_icons0")[0].src="img/RSRPEmpty.png";
+                $("#enlarger_rsrp_icons1")[0].src="img/RSRPEmpty.png";
+                $("#enlarger_rsrp_icons2")[0].src="img/RSRPEmpty.png";
+                $("#enlarger_rsrp_icons3")[0].src="img/RSRPEmpty.png";
+                $("#enlarger_rsrp1")[0].innerText="0 dBm";
+                $("#enlarger_rsrp2")[0].innerText="0 dBm";
+                $("#enlarger_rsrp3")[0].innerText="0 dBm";
+                $("#enlarger_rsrp4")[0].innerText="0 dBm";
+            }
+        }
+    }
+    XHRGet(wirelessHandle1, "./cgi-bin/wirelessstatus.cgi?Command=GetWireless", true,null,3,null);
+    $("#SingalScreen").on("click",function () {
+        $("#signal_screen").show();
+        //Send requests regularly
+        //XHRGet(wirelessHandle1, "./cgi-bin/wirelessstatus.cgi?Command=GetWireless", true,null,3,null);
+        timerIDJ = setInterval("getWirelessData1();",5000);
+    })
+    $("#close_btn").on("click",function () {
+        $("#signal_screen").hide();
+        //Turn off the timer
+        clearInterval(timerIDJ);
+    })
+    //LTE end
+
+    //LAN Status Start
+    function getLocalNetworkStatusHandle(xmlDoc)
+    {
+        document.getElementById("getLanIp").innerHTML = getDataFromTag(xmlDoc, "IPV4ADDRESS");
+        document.getElementById("getLanIpv6").innerHTML = getDataFromTag(xmlDoc, "IPV6ADDRESS");
+        document.getElementById("getLanMask").innerHTML = getDataFromTag(xmlDoc, "IPV4NETMASK");
+        document.getElementById("getLanMac").innerHTML = getDataFromTag(xmlDoc, "IPV4MACADDR");
+        document.getElementById("getLanIpv6Prefix").innerHTML = getDataFromTag(xmlDoc, "IPV6PREFIX");
+        document.getElementById("getLanIpv6PrefixLen").innerHTML = getDataFromTag(xmlDoc, "IPV6PREFIXLEN");
+
+
+
+        var tmpStatus = getDataFromTag(xmlDoc,"ConnectedStatusStr");
+        //document.getElementById("ConnectedStatusStr").innerHTML = TT(tmpStatus);
+
+        var isCont = true;
+        if(tmpStatus == "Disconnected"){
+            isCont = false;
+        }
+
+        //var ary = ["getWanIp","getDns1","getDns2","getWanIpv6","getDns3","getDns4"];
+
+//        for(var i = 0; i< ary.length;i++){
+//            var keystr = ary[i];
+//            var vals = getDataFromTag(xmlDoc, keystr);
+//            if(isCont){
+//                if(keystr == "getDns3" || keystr == "getDns4"){
+//                    if(vals == "0" || vals == 0){
+//                        document.getElementById(keystr).innerHTML = "";
+//                        continue;
+//                    }
+//                }
+//                if(vals =="::" || vals.match("0.0.0.0") != null){
+//                    document.getElementById(keystr).innerHTML = "";
+//                }else{
+//                    document.getElementById(keystr).innerHTML = vals;
+//                }
+//            }else{
+//                document.getElementById(keystr).innerHTML = "";
+//            }
+//        }
+
+        var pdntype = getDataFromTag(xmlDoc, "pdntype");
+        if(pdntype == 0){
+//                document.getElementById("IPv4Info").style.display = "";
+//                document.getElementById("IPv6Info").style.display = "none";
+        } else if(pdntype == 1){
+//                document.getElementById("IPv4Info").style.display = "none";
+//                document.getElementById("IPv6Info").style.display = "";
+        } else if(pdntype == 2){
+//                document.getElementById("IPv4Info").style.display = "";
+//                document.getElementById("IPv6Info").style.display = "";
+        }
+
+        var operMode = getDataFromTag(xmlDoc, "getOperMode");
+        if (operMode == "3") {
+            //document.getElementById("Bridge1Headline").style.display = "";
+            //document.getElementById("BridgeIPInfo").style.display = "";
+
+            tmpStatus = getDataFromTag(xmlDoc,"bridge_ConnectedStatusStr");
+            //document.getElementById("bridge_ConnectedStatusStr").innerHTML = TT(tmpStatus);
+
+            isCont = true;
+            if(tmpStatus == "Disconnected"){
+                isCont = false;
+            }
+
+//            ary = ["bridge_getDns1","bridge_getDns2"];
+//
+//            for(var i = 0; i< ary.length;i++){
+//                var keystr = ary[i];
+//                var vals = getDataFromTag(xmlDoc, keystr);
+//                if(isCont){
+//                    if(vals =="::" || vals.match("0.0.0.0") != null){
+//                        document.getElementById(keystr).innerHTML = "";
+//                    }else{
+//                        document.getElementById(keystr).innerHTML = vals;
+//                    }
+//                }else{
+//                    document.getElementById(keystr).innerHTML = "";
+//                }
+//            }
+        } else {
+            //document.getElementById("Bridge1Headline").style.display = "none";
+            //document.getElementById("BridgeIPInfo").style.display = "none";
+        }
+        if (operMode != "3"){
+//                $('#bridge1').addClass('hidden');
+//                $('#bridge2').addClass('hidden');
+        }else{
+//                $('#bridge1').removeClass('hidden');
+//                $('#bridge2').removeClass('hidden');
+        }
+    }
+    function PageInit()
+    {
+        getLocalNetworkStatus();
+        setInterval("getLocalNetworkStatus();",10000);
+        getLocalNetworkStatusHandle();
+    }
+    function getLocalNetworkStatus()
+    {
+        XHRGet(getLocalNetworkStatusHandle, "./cgi-bin/laninfo.cgi?Command=getLocalNetworkStatusASP", true);
+    }
+    //LAN Status End
+
+    //dhcp client list Start
+    var apinfo1 = [];
+    var list_num1;
+
+    function getDhcpListHandle(xmlDoc)
+    {
+        var dhcpclilist = xmlDoc.getElementsByTagName("clilist");
+        list_num1 = dhcpclilist.length;
+        if (dhcpclilist)
+        {
+            for (var i=0; i<list_num1; i++)
+            {
+                var clilist = dhcpclilist.item(i);
+                apinfo1[i] = new Object();
+                apinfo1[i].ip = getDataFromTag(clilist, "lease_nip");
+                apinfo1[i].LeaseTime = getDataFromTag(clilist, "lease_time");
+                apinfo1[i].mac = getDataFromTag(clilist, "lease_mac");
+                apinfo1[i].hostname = getDataFromTag(clilist, "lease_hostname");
+                apinfo1[i].non_ascii = ("true" === getDataFromTag(clilist, "lease_non_ascii"));
+            }
+        }
+        dhcplisthtml();
+    }
+
+    function initialize1()
+    {
+        getDhcpList();
+        getLanStatus();
+        setInterval("getDhcpList();",10000);
+        setInterval(function () {
+            $("#connect_device_number").html(list_num1);
+        },10000);
+        setInterval("getLanStatus();",100000);
+    }
+
+    function getLanStatus()
+    {
+        XHRGet(getLanStatusHandle,"./cgi-bin/laninfo.cgi?Command=getLocalNetworkLinkStatus",true)
+    }
+
+    function getLanStatusHandle(xmlDoc)
+    {
+         var link = getDataFromTag(xmlDoc, "SPEED");
+         if(link== "-1"){
+            Show_Icon('lan_connection_icons',icon_lan_status[1]);
+            Show_Text("lannetstat", "Link Down");
+         }else{
+            Show_Icon('lan_connection_icons',icon_lan_status[0]);
+            Show_Text("lannetstat", link);
+         }
+    }
+    function getDhcpList()
+    {
+        XHRGet(getDhcpListHandle, "./cgi-bin/dhcpcliinfo.cgi?Command=getDhcpList", true);
+    }
+
+    function dhcplisthtml()
+    {
+        var entityMap = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': '&quot;',
+            "'": '&#39;',
+            "/": '&#x2F;'
+        };
+
+        function escapeHtml(string) {
+            return String(string).replace(/[&<>"'\/]/g, function (s) {
+                return entityMap[s];
+            });
+        }
+
+        var clilisttable="<tbody class='gray_tbody'><tr>" + "<th class='table_td' align='center'>"+TT('Hostname')+"</th><th class='table_td' align='center'>"+TT('MAC Address')+"</th><th class='table_td' align='center'>"+TT('IP Address')+"</th><th class='table_td' align='center'>"+TT('Lease Time')+"</th>" + "</tr>";
+        for(var i=0; i<list_num1; i++)
+        {
+            clilisttable  += "<tr>" + "<td class='table_td' align='center' style=\"word-break:break-all\">" + (apinfo1[i].non_ascii ? apinfo1[i].mac.toUpperCase() : escapeHtml(apinfo1[i].hostname)) + "</td><td class='table_td' align='center'>" + apinfo1[i].mac.toUpperCase() + "</td><td class='table_td' align='center'>"+ apinfo1[i].ip +"</td><td class='table_td' align='center'>" + apinfo1[i].LeaseTime + "</td>" + "</tr>";
+        }
+        clilisttable+="</tbody>";
+        $('#dhcpclilisttable').html(clilisttable);
+    }
+    //shcp client list End
+
+    function init_apn(){
+        get_apn();
+        setInterval("get_apn();",10000);
+    }
+    function get_apn() {
+        XHRGet(get_apnHandle, "./cgi-bin/pdn_info.cgi?Command=getPDNInfo", true);
+    }
+    function get_apnHandle(xmlDoc){
+        var pdn_info = xmlDoc.getElementsByTagName("pdn_info");
+        var str="<span class='panel-title'>Internet Status</span>";
+        var PDN_list=pdn_info.item(0);
+        var pdncnt=(WhatBrowser == BrowserType.IE11) ? PDN_list.childElementCount : ((WhatBrowser.match('IE') != null) ? PDN_list.childNodes.length : PDN_list.childElementCount);
+        if (pdncnt>0){
+            for(var i=0;i<pdncnt;i++){
+                var pdninfo=PDN_list.getElementsByTagName("PDN").item(i);
+                var profile=getDataFromTag(pdninfo,"profile");
+                var ipaddr=getDataFromTag(pdninfo,"ipaddr");
+                var prim_dns=getDataFromTag(pdninfo,"prim_dns");
+                var sec_dns=getDataFromTag(pdninfo,"sec_dns");
+                var ipv6_addr=getDataFromTag(pdninfo,"ipv6_addr");
+                var ipv6_pri_dns=getDataFromTag(pdninfo,"ipv6_pri_dns");
+                var ipv6_sec_dns=getDataFromTag(pdninfo,"ipv6_sec_dns");
+                str+="<table style='width: 50%;float: left;'>"
+                    +"<tbody class='gray_tbody'>"
+                        +"<tr><td width='35%'>Profile Name ：</td><td>"+profile+"</td></tr>"
+                        +"<tr><td width='35%'>IPv4 Address ：</td><td>"+ipaddr+"</td></tr>"
+                        +"<tr><td width='35%'>IPv4 Primary DNS ：</td><td>"+prim_dns+"</td></tr>"
+                        +"<tr><td width='35%'>IPv4 Secondary DNS ：</td><td>"+sec_dns+"</td></tr>"
+                    +"</tbody>"
+                +"</table>"
+                +"<table style='width: 50%;float: right;'>"
+                    +"<tbody class='gray_tbody'>"
+                        +"<tr><td width='35%' style='color: transparent'>I</td><td style='color: transparent'>D</td></tr>"
+                        +"<tr><td width='35%'>IPv6 Address ：</td><td>"+ipv6_addr+"</td></tr>"
+                        +"<tr><td width='35%'>IPv6 Primary DNS ：</td><td>"+ipv6_pri_dns+"</td></tr>"
+                        +"<tr><td width='35%'>IPv6 Secondary DNS ：</td><td>"+ipv6_sec_dns+"</td></tr>"
+
+                    +"</tbody>"
+                +"</table><div style='color: transparent'>f</div>"
+
+            }
+        }
+        $("#apn_out").html(str);
+    }
+
+    //Initialization data
+    $(function(){
+        sysinfoSetting();//Initialize system information
+        init();//Initialize LTEStatus
+        PageInit();//Initialize LAN Status
+        initialize1();//Initialize dhcp List
+        init_apn();//初始化apn
+
+        //Initialize the device connection signal, network status, and number of device connections
+        preload_state_icons();
+        $('#status_icons_jquery').empty();
+        $('#condensed_icons_jquery').empty();
+        $('#quality').empty();
+        $('#netstat').empty();
+        $("#connect_device_number").html(list_num1);
+
+        Show_Icon('status_icons_jquery',icon_rssi_5_SG[0]);
+        Show_Icon('condensed_icons_jquery',icon_internet[0]);
+        Show_Text("quality",icon_rssi_text[0]);
+//        Show_Text("netstat",icon_internet_text[0]);
+
+        $("#rsrp_icons0")[0].src="img/RSRPEmpty.png";
+        $("#rsrp_icons1")[0].src="img/RSRPEmpty.png";
+        $("#rsrp_icons2")[0].src="img/RSRPEmpty.png";
+        $("#rsrp_icons3")[0].src="img/RSRPEmpty.png";
+        $("#rsrp1")[0].innerText="0 dBm";
+        $("#rsrp2")[0].innerText="0 dBm";
+        $("#rsrp3")[0].innerText="0 dBm";
+        $("#rsrp4")[0].innerText="0 dBm";
+
+        getLteStatusIcons();
+        icon_timer=setInterval("getLteStatusIcons();",10000);//Get the signal status once in 10s
+
+    });
+</script>
+<script type="text/javascript">
+    String.prototype.format = function()
+    {
+        if (!RegExp)
+            return;
+
+        var html_esc = [/&/g, '&#38;', /"/g, '&#34;', /'/g, '&#39;', /</g, '&#60;', />/g, '&#62;'];
+        var quot_esc = [/"/g, '&#34;', /'/g, '&#39;'];
+
+        function esc(s, r) {
+            for( var i = 0; i < r.length; i += 2 )
+                s = s.replace(r[i], r[i+1]);
+            return s;
+        }
+
+        var str = this;
+        var out = '';
+        var re = /^(([^%]*)%('.|0|\x20)?(-)?(\d+)?(\.\d+)?(%|b|c|d|u|f|o|s|x|X|q|h|j|t|m))/;
+        var a = b = [], numSubstitutions = 0, numMatches = 0;
+
+        while( a = re.exec(str) )
+        {
+            var m = a[1];
+            var leftpart = a[2], pPad = a[3], pJustify = a[4], pMinLength = a[5];
+            var pPrecision = a[6], pType = a[7];
+
+            numMatches++;
+
+            if (pType == '%')
+            {
+                subst = '%';
+            }
+            else
+            {
+                if (numSubstitutions < arguments.length)
+                {
+                    var param = arguments[numSubstitutions++];
+
+                    var pad = '';
+                    if (pPad && pPad.substr(0,1) == "'")
+                        pad = leftpart.substr(1,1);
+                    else if (pPad)
+                        pad = pPad;
+
+                    var justifyRight = true;
+                    if (pJustify && pJustify === "-")
+                        justifyRight = false;
+
+                    var minLength = -1;
+                    if (pMinLength)
+                        minLength = parseInt(pMinLength);
+
+                    var precision = -1;
+                    if (pPrecision && pType == 'f')
+                        precision = parseInt(pPrecision.substring(1));
+
+                    var subst = param;
+
+                    switch(pType)
+                    {
+                        case 'b':
+                            subst = (parseInt(param) || 0).toString(2);
+                            break;
+
+                        case 'c':
+                            subst = String.fromCharCode(parseInt(param) || 0);
+                            break;
+
+                        case 'd':
+                            subst = (parseInt(param) || 0);
+                            break;
+
+                        case 'u':
+                            subst = Math.abs(parseInt(param) || 0);
+                            break;
+
+                        case 'f':
+                            subst = (precision > -1)
+                                ? ((parseFloat(param) || 0.0)).toFixed(precision)
+                                : (parseFloat(param) || 0.0);
+                            break;
+
+                        case 'o':
+                            subst = (parseInt(param) || 0).toString(8);
+                            break;
+
+                        case 's':
+                            subst = param;
+                            break;
+
+                        case 'x':
+                            subst = ('' + (parseInt(param) || 0).toString(16)).toLowerCase();
+                            break;
+
+                        case 'X':
+                            subst = ('' + (parseInt(param) || 0).toString(16)).toUpperCase();
+                            break;
+
+                        case 'h':
+                            subst = esc(param, html_esc);
+                            break;
+
+                        case 'q':
+                            subst = esc(param, quot_esc);
+                            break;
+
+                        case 'j':
+                            subst = String.serialize(param);
+                            break;
+
+                        case 't':
+                            var td = 0;
+                            var th = 0;
+                            var tm = 0;
+                            var ts = (param || 0);
+
+                            if (ts > 60) {
+                                tm = Math.floor(ts / 60);
+                                ts = (ts % 60);
+                            }
+
+                            if (tm > 60) {
+                                th = Math.floor(tm / 60);
+                                tm = (tm % 60);
+                            }
+
+                            if (th > 24) {
+                                td = Math.floor(th / 24);
+                                th = (th % 24);
+                            }
+
+                            subst = (td > 0)
+                                ? String.format('%dd %dh %dm %ds', td, th, tm, ts)
+                                : String.format('%dh %dm %ds', th, tm, ts);
+
+                            break;
+
+                        case 'm':
+                            var mf = pMinLength ? parseInt(pMinLength) : 1000;
+                            var pr = pPrecision ? Math.floor(10*parseFloat('0'+pPrecision)) : 2;
+
+                            var i = 0;
+                            var val = parseFloat(param || 0);
+                            var units = [ '', 'K', 'M', 'G', 'T', 'P', 'E' ];
+
+                            for (i = 0; (i < units.length) && (val > mf); i++)
+                                val /= mf;
+
+                            subst = val.toFixed(pr) + ' ' + units[i];
+                            break;
+                    }
+                }
+            }
+
+            out += leftpart + subst;
+            str = str.substr(m.length);
+        }
+
+        return out + str;
+    }
+    String.format = function()
+    {
+        var a = [ ];
+        for (var i = 1; i < arguments.length; i++)
+            a.push(arguments[i]);
+        return ''.format.apply(arguments[0], a);
+    }
+
+    var width  = 760;
+    var height = 300;
+    var step   = 5;
+
+    var data_wanted = Math.floor(width / step);
+
+    var data_rx = [ ];
+    var data_tx = [ ];
+
+    var line_rx;
+    var line_tx;
+
+    var label_25;
+    var label_50;
+    var label_75;
+
+    var label_rx_cur;
+    var label_rx_avg;
+    var label_rx_peak;
+    var label_rx_sum;
+
+    var label_tx_cur;
+    var label_tx_avg;
+    var label_tx_peak;
+    var label_tx_sum;
+
+    var label_scale;
+    var new_data_rx;
+    var new_data_tx;
+
+    function bandwidth_label(bytes, br)
+    {
+        var uby = 'kB/s';
+        var kby = (bytes / 1000);
+
+        if (kby >= 1000)
+        {
+            uby = 'MB/s';
+            kby = kby / 1000;
+        }
+
+        var ubi = 'kbit/s';
+        var kbi = (bytes * 8 / 1000);
+
+        if (kbi >= 1000)
+        {
+            ubi = 'Mbit/s';
+            kbi = kbi / 1000;
+        }
+        return String.format("%f %s%s(%f %s)",
+            kbi.toFixed(2), ubi,
+            br ? '<br />' : ' ',
+            kby.toFixed(2), uby
+        );
+    }
+
+    //Get the sum of upstream and downstream traffic and packets
+    function throughput_label(bytes, packages)
+    {
+        var uby = 'B';
+        var kby = Number(bytes);
+        //var kby = (bytes / 1024);  //caobaoguo delete
+        if(kby >= 1024)
+        {
+            kby = kby/1024;
+            uby = 'KB';
+            if(kby >= 1024)
+            {
+                kby = kby/1024;
+                uby = 'MB';
+                if(kby >= 1024)
+                {
+                    kby = kby/1024;
+                    uby = 'GB';
+                }
+            }
+        }
+        return String.format("%f %s%s%f %s",
+            kby.toFixed(2), uby, '<br />', packages, 'PKG');
+    }
+
+    window.setTimeout(
+        function() {
+            var svg = document.getElementById('bwsvg');
+
+            /* find sizes */
+            width       = svg.getBoundingClientRect().width;
+            height      = svg.getBoundingClientRect().height;
+
+            data_wanted = Math.ceil(width / step);
+            /* prefill datasets */
+            for (var i = 0; i < data_wanted; i++)
+            {
+                data_rx[i] = 0;
+                data_tx[i] = 0;
+            }
+
+            /* find svg elements */
+            line_rx = document.getElementById('rx');
+            line_tx = document.getElementById('tx');
+
+            label_25 = document.getElementById('label_25');
+            label_50 = document.getElementById('label_50');
+            label_75 = document.getElementById('label_75');
+
+            label_rx_cur  = document.getElementById('rx_bw_cur');
+            label_rx_avg  = document.getElementById('rx_bw_avg');
+            label_rx_peak = document.getElementById('rx_bw_peak');
+            label_rx_sum = document.getElementById('rx_bw_sum');
+
+            label_tx_cur  = document.getElementById('tx_bw_cur');
+            label_tx_avg  = document.getElementById('tx_bw_avg');
+            label_tx_peak = document.getElementById('tx_bw_peak');
+            label_tx_sum = document.getElementById('tx_bw_sum');
+
+            label_scale   = document.getElementById('scale');
+
+            /* plot horizontal time interval lines */
+            for (var i = width % (step * 60); i < width; i += step * 60)
+            {
+                var line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+                line.setAttribute('x1', i);
+                line.setAttribute('y1', 0);
+                line.setAttribute('x2', i);
+                line.setAttribute('y2', '100%');
+                line.setAttribute('style', 'stroke:black;stroke-width:0.1');
+
+                var text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                text.setAttribute('x', i + 5);
+                text.setAttribute('y', 15);
+                text.setAttribute('style', 'fill:#999999; font-size:9pt');
+                text.appendChild(document.createTextNode(Math.round((width - i) / step / 60) * 1 + 'm'));
+
+                label_25.parentNode.appendChild(line);
+                label_25.parentNode.appendChild(text);
+            }
+
+            label_scale.innerHTML = String.format('(%d minute window, %d second interval)', data_wanted / 60, 3);
+
+            function Getthroughput_data() {
+                XHRGet(throughputHandle, "./cgi-bin/throughput.cgi?Command=getThroughput", true);
+            }
+
+            Getthroughput_data();
+
+            setInterval(function () {
+                Getthroughput_data();
+            },3000);
+
+            function throughputHandle(xmlDoc) {
+                var throughput_list=xmlDoc.getElementsByTagName("netratelist");
+                if (throughput_list){
+                    info=throughput_list.item(0);
+                    var time=getDataFromTag(info,"time");
+                    var rv_dl_rate=getDataFromTag(info,"dl_rate");//Downlink rate
+                    var rv_rxp=getDataFromTag(info,"rxp");//Downstream data packet
+                    var rv_rxb=getDataFromTag(info,"rxb");//Total downstream traffic
+                    var rv_ul_rate=getDataFromTag(info,"ul_rate");//Uplink rate
+                    var rv_txp=getDataFromTag(info,"txp");//Upstream data packet
+                    var rv_txb=getDataFromTag(info,"txb");//Total upstream traffic
+
+                    var data_max   = 1;var data_scale = 0;
+
+                    var data_rx_cur = 0;var data_rx_avg = 0;var data_rx_peak = 0;
+                    var data_rx_sum = 0;var data_rx_packages = 0;
+
+                    var data_tx_cur = 0;var data_tx_avg = 0;var data_tx_peak = 0;
+                    var data_tx_sum = 0;var data_tx_packages = 0;
+
+                    /*get data from data source*/
+                    data_rx_cur = rv_dl_rate;data_rx_sum = rv_rxb;data_rx_packages = rv_rxp;
+                    data_tx_cur = rv_ul_rate;data_tx_sum = rv_txb;data_tx_packages = rv_txp;
+
+                    data_rx.push(Number(data_rx_cur));
+                    data_tx.push(Number(data_tx_cur));
+
+
+                    /* cut off outdated entries */
+                    data_rx = data_rx.slice(data_rx.length - data_wanted, data_rx.length);
+                    data_tx = data_tx.slice(data_tx.length - data_wanted, data_tx.length);
+
+                    /* find peak */
+                    for (var i = 0; i < data_rx.length; i++)
+                    {
+                        if(Math.max(data_max, data_rx[i]) >= Math.max(data_max, data_tx[i]))
+                            data_max = Math.max(data_max, data_rx[i]);
+                        else
+                            data_max = Math.max(data_max, data_tx[i]);
+
+                        data_rx_peak = Math.max(data_rx_peak, data_rx[i]);
+                        data_tx_peak = Math.max(data_tx_peak, data_tx[i]);
+
+                        if (i > 0)
+                        {
+                            data_rx_avg = (data_rx_avg + data_rx[i]) / 2;
+                            data_tx_avg = (data_tx_avg + data_tx[i]) / 2;
+                        }
+                        else
+                        {
+                            data_rx_avg = data_rx[i];
+                            data_tx_avg = data_tx[i];
+                        }
+                    }
+
+                    data_scale = height / (data_max * 1.1);
+
+                    /* plot data */
+                    var pt_rx = '0,' + height;
+                    var pt_tx = '0,' + height;
+
+                    var y_rx = 0;
+                    var y_tx = 0;
+
+                    new_data_rx=data_rx.slice(data_rx.length - (data_rx.length/3), data_rx.length);
+                    new_data_tx=data_tx.slice(data_tx.length - (data_tx.length/3), data_tx.length);
+                    for (var i = 0; i < (data_rx.length/3); i++)
+                    {
+                        var x = i * step * 3 ;
+
+                        y_rx = height - Math.floor(new_data_rx[i] * data_scale);
+                        y_tx = height - Math.floor(new_data_tx[i] * data_scale);
+
+                        pt_rx += ' ' + x + ',' + y_rx;
+                        pt_tx += ' ' + x + ',' + y_tx;
+                    }
+
+                    pt_rx += ' ' + width + ',' + y_rx + ' ' + width + ',' + height;
+                    pt_tx += ' ' + width + ',' + y_tx + ' ' + width + ',' + height;
+
+                    line_rx.setAttribute('points', pt_rx);
+                    line_tx.setAttribute('points', pt_tx);
+
+                    label_25.firstChild.data = bandwidth_label(1.1 * 0.25 * data_max);
+                    label_50.firstChild.data = bandwidth_label(1.1 * 0.50 * data_max);
+                    label_75.firstChild.data = bandwidth_label(1.1 * 0.75 * data_max);
+
+                    label_rx_cur.innerHTML = bandwidth_label(data_rx_cur, true);
+                    label_tx_cur.innerHTML = bandwidth_label(data_tx_cur, true);
+
+                    label_rx_avg.innerHTML = bandwidth_label(data_rx_avg, true);
+                    label_tx_avg.innerHTML = bandwidth_label(data_tx_avg, true);
+
+                    label_rx_peak.innerHTML = bandwidth_label(data_rx_peak, true);
+                    label_tx_peak.innerHTML = bandwidth_label(data_tx_peak, true);
+
+                    label_rx_sum.innerHTML = throughput_label(data_rx_sum, data_rx_packages);
+                    label_tx_sum.innerHTML = throughput_label(data_tx_sum, data_tx_packages);
+                }
+            }
+
+        }, 4000
+    );
+</script>
+</body>
+
+</html>
