@@ -1,0 +1,820 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://192.168.1.1/overview.html
+Subject: 4G LTE WiFi Router
+Date: Sun, 27 Dec 2026 17:16:28 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----"
+
+
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: text/html
+Content-ID: <frame-291044491AB243829DE6C481456D0A2C@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/overview.html
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Cache-control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Cache" content="no-cache">
+    
+    <meta http-equiv="content-language" content="en-US">
+    <meta name="page" content="overview">
+    <meta name="description" content="system info">
+    <meta name="format-detection" content="telephone=no,email=no,address=no"> 
+    <meta name="stok" content="66BABC90C6BEA8ECEA50B77FEF10092C75D216D2F851C92D2762F9A4CAA1C8A87DE09BA5A0E0F311831045DDE77476151502D1AE838EC47CC8F2844C0A7B428A5E8BD833AD40EAD45A8A41F3A7128462CB4F684F3073F36F4611B4DFD4A689C233567E2A87B26AC5555BA0F85FA5E27441757E55E249D983A73F9ADF47C82193">
+
+    <title>4G LTE WiFi Router</title>
+
+    <link href="http://192.168.1.1/css/index.css" rel="stylesheet" type="text/css">
+    
+    
+    
+    
+    
+    <link href="http://192.168.1.1/css/box_menu.css" rel="stylesheet" type="text/css">
+
+    
+    
+</head>
+
+<body>
+<div id="frame" style="display: block;">
+
+    <div id="top">
+
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Cache-control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Cache" content="no-cache">
+
+
+
+<div class="top_inside">
+    <div class="top_left_log">
+        <div class="top_logo_out">
+		 <img src="http://192.168.1.1/img/mbn-logo.png" style="width: 150px;">
+		</div>
+    </div>
+
+
+    <!--<span id="top_title"></span>-->
+    <div class="top_control">
+        <!--<div id="icon_area"></div>-->
+        <select id="lang_selector" class="Select_out" style="opacity: 0"></select>
+
+    </div>
+
+
+</div>
+
+
+
+</div>
+    <div id="middle" style="height: 1672px;">
+        <div id="left-side"><div id="sidebar"><ul><li class="open"><a href="http://192.168.1.1/overview.html" class="active"><i></i> <span>Status</span></a><ul><li><a href="http://192.168.1.1/overview.html" class="green">Overview</a></li></ul></li><li class="submenu"><a href="http://192.168.1.1/overview.html"><i></i> <span>Network</span></a><ul><li><a href="http://192.168.1.1/lan_settings.html">LAN Settings</a></li><li><a href="http://192.168.1.1/wan_settings.html">WAN Settings</a></li><li><a href="http://192.168.1.1/vpn_settings.html">VPN Settings</a></li><li><a href="http://192.168.1.1/wlan.html">WLAN Settings</a></li><li><a href="http://192.168.1.1/ddns.html">DDNS</a></li><li><a href="http://192.168.1.1/route_settings.html">Static Routes</a></li><li><a href="http://192.168.1.1/dmz.html">DMZ</a></li><li><a href="http://192.168.1.1/upnp.html">UPnP</a></li></ul></li><li class="submenu"><a href="http://192.168.1.1/overview.html"><i></i> <span>LTE</span></a><ul><li><a href="http://192.168.1.1/internet_settings.html">Connection Settings</a></li><li><a href="http://192.168.1.1/edit_apn_profile.html">Edit APN Profile</a></li><li><a href="http://192.168.1.1/pin_management.html">PIN Management</a></li><li><a href="http://192.168.1.1/cell_selection.html">Cell Selection</a></li></ul></li><li class="submenu"><a href="http://192.168.1.1/overview.html"><i></i> <span>Security</span></a><ul><li><a href="http://192.168.1.1/firewall_settings.html">Firewall Settings</a></li><li><a href="http://192.168.1.1/ip_filtering.html">IP Filtering</a></li><li><a href="http://192.168.1.1/ipv6_filtering.html">IPv6 Filtering</a></li><li><a href="http://192.168.1.1/mac_filtering.html">MAC Filtering</a></li><li><a href="http://192.168.1.1/url_filter.html">URL Filtering</a></li><li><a href="http://192.168.1.1/connect_limit.html">Connect Limit</a></li><li><a href="http://192.168.1.1/schedule.html">Schedule</a></li></ul></li><li class="submenu"><a href="http://192.168.1.1/overview.html"><i></i> <span>NAT</span></a><ul><li><a href="http://192.168.1.1/port_forwarding.html">Port Forwarding</a></li><li><a href="http://192.168.1.1/alg_setting.html">ALG Settings</a></li></ul></li><li class="submenu"><a href="http://192.168.1.1/overview.html"><i></i> <span>System</span></a><ul><li><a href="http://192.168.1.1/account.html">Account</a></li><li><a href="http://192.168.1.1/ntp.html">NTP</a></li><li><a href="http://192.168.1.1/snmp.html">SNMP</a></li><li><a href="http://192.168.1.1/backup_setting.html">Restore</a></li><li><a href="http://192.168.1.1/diagnostic.html">Diagnosis</a></li><li><a href="http://192.168.1.1/traffic_statistics.html">Traffic Statistics</a></li></ul></li><li class="submenu"><a href="http://192.168.1.1/overview.html##" id="reboot"><i></i> <span>Reboot</span></a></li><li class="submenu"><a href="http://192.168.1.1/overview.html#" id="Exit"><i></i><span>Log out</span></a></li></ul></div></div>
+        <div id="content">
+            <div>
+                <!--Add SIM card, network port, whether it is connected to the Internet-->
+                <div class="ov_top">
+                    <a id="ov_content" name="ov_content" style="line-height: 40px">Current State
+                        <div id="status-nav">
+                            <div class="status_box">
+                                <div class="iphone_count_icons">
+                                    <!--<img style="vertical-align: middle; margin: 0px 0 5px 0px;" src="img/iphone_count.png">-->
+                                </div>
+                                <div class="status_right">
+                                    <span class="status_right-top" id="connect_device_number">1</span>
+                                    <span class="status_right-bottom">Devices Connected</span>
+                                </div>
+                            </div>
+
+                            <div class="status_box">
+                                <div class="wifi_connection_icons" id="lan_connection_icons">
+                                <img src="http://192.168.1.1/img/port_up.png" class="img_styles"></div>
+                               <div class="status_right">
+                                    <span class="status_right-top" id="lannetstat">10Mb/s</span>
+                                    <span class="status_right-bottom" style="">Lan State</span>
+                               </div>
+                            </div>
+
+                            <div class="status_box">
+                                <div class="connection_quality_icons" id="status_icons_jquery"><img src="http://192.168.1.1/img/Signal_5_3.png" class="img_styles"></div>
+                                <div class="status_right">
+                                    <span class="status_right-top" id="quality">Normal</span>
+                                    <span class="status_right-bottom">Signal Intensity</span>
+                                </div>
+                            </div>
+                            <div class="status_box">
+                                <div class="wifi_connection_icons" id="condensed_icons_jquery"><img src="http://192.168.1.1/img/Internet_No.png" class="img_styles"><img src="http://192.168.1.1/img/Internet.png" class="img_styles"></div>
+                                <div class="status_right">
+                                    <span class="status_right-top" id="netstat">Connected</span>
+                                    <span class="status_right-bottom" style="">Connection State</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!--system message-->
+                <fieldset class="cbi-section">
+                    <legend>Device Info</legend><span class="panel-title">Device Info</span>
+                    <table style="width: 50%; float:left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">Product Name Ôºö</td><td>LTE ROUTER</td></tr>
+                        <tr><td width="35%">Product Model Ôºö</td><td id="product_model">MN6200D</td></tr>
+                        <tr><td width="35%">Hardware Version Ôºö</td><td id="mb_hw_ver">A</td></tr>
+                        <tr><td width="35%">LTE Module FW Version Ôºö</td><td id="lte_fw">0.3.4.1</td></tr>
+                        <tr><td width="35%">LTE Connection Time Ôºö</td><td id="strLTETime">37 mins, 32 secs</td></tr>
+
+
+                        <!--<tr><td width="35%">U-boot Version Ôºö</td><td id="uboot_ver"></td></tr>-->
+                        <!--<tr><td width="35%">LTE Support Bands Ôºö</td><td id="strLteBand"></td></tr>-->
+                        <!--<tr><td width="35%">Modem Chip Version Ôºö</td><td id="modem_ver"></td></tr>-->
+                        </tbody>
+                    </table>
+                    <table style="width: 50%; float:right;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">Software Version Ôºö</td><td id="fw_ver">1.1.49</td></tr>
+                        <tr><td width="35%">Software Build Time Ôºö</td><td id="built_tm">Sep  8 2025 03:15:18</td></tr>
+                        <tr><td width="35%">SN Ôºö</td><td id="mb_sn">6320509384</td></tr>
+                        <tr><td width="35%">IMEI Ôºö</td><td id="imeistr">358215108617897</td></tr>
+
+                        <!--<tr><td width="35%">Main Board MAC Ôºö</td><td id="idu_mac"></td></tr>-->
+                        <!--<tr><td width="35%">LTE Status Ôºö</td><td id="lte_status"></td></tr>-->
+                        <tr><td width="35%">System Up Time Ôºö</td><td id="strUpTime">39 mins, 36 secs</td></tr>
+                        <!--<tr><td width="35%">NTP Status Ôºö</td><td id="strNTP"></td></tr>-->
+                        </tbody></table>
+                </fieldset>
+
+                <!--lteStatus-->
+                <fieldset class="cbi-section">
+                    <legend>LTE Status</legend><span class="panel-title">LTE Status</span>
+                    <table style="width: 30%; float: left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">USIM Ôºö</td><td id="USIM">Available</td></tr>
+                        <tr><td width="35%">IMSI Ôºö</td><td id="interIMSI">432445322360271</td></tr>
+                        <tr><td width="35%">PLMN Ôºö</td><td id="interPLMN">43211</td></tr>
+                        <!--<tr><td width="35%">Service Status Ôºö</td><td id="Status_Service"></td></tr>-->
+                        <tr><td width="35%">PCI Ôºö</td><td id="interpci">193</td></tr>
+                        <tr><td width="35%">Cell ID Ôºö</td><td id="interCellid">63</td></tr>
+                        <tr><td width="35%">eNB ID Ôºö</td><td id="intereNBid">610472</td></tr>
+                        <tr><td width="35%">EARFCN Ôºö</td><td id="interEARFCN">1498</td></tr>
+                        <tr><td width="35%">Band Ôºö</td><td id="interBand">3</td></tr>
+                        <tr><td width="35%">Bandwidth(MHz) Ôºö</td><td id="interBandwidth">20</td></tr>
+                        <tr><td width="35%">CINR Ôºö</td><td id="intercinr">7.0 / 0.2 / 0.0 / 0.0</td></tr>
+                        <!--<tr><td width="35%">Cell ID Ôºö</td><td id="interCellid"></td></tr>-->
+                        </tbody></table>
+                    <table style="width: 30%; float: left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">DL Frequency(MHz) Ôºö</td><td id="interFrequency">1834.8</td></tr>
+                        <tr><td width="35%">UL Frequency(MHz) Ôºö</td><td id="interULFrequency">1739.8</td></tr>
+                        <tr><td width="35%">RSSI(dBm) Ôºö</td><td id="interrssi">-72.3 / -79.6 / 0.0 / 0.0</td></tr>
+                        <!--<tr><td width="35%">RSRP(dBm) Ôºö</td><td id="interrsrp"></td></tr>-->
+                        <tr><td width="35%">RSRQ(dB) Ôºö</td><td id="interrsrq">-9.5 / -12.1 / 0.0 / 0.0</td></tr>
+                        <tr><td width="35%">SINR(dB) Ôºö</td><td id="intersinr">6</td></tr>
+                        <!--<tr><td width="35%">CQI1 Ôºö</td><td id="intercqi1">NONE</td></tr>-->
+                        <!--<tr><td width="35%">CQI2 Ôºö</td><td id="intercqi2">NONE</td></tr>-->
+                        <tr><td width="35%">CQI Ôºö</td><td id="intercqi">4 / 4</td></tr>
+                        <tr><td width="35%">TXPWR(dBm) Ôºö</td><td id="intertxpwr">22.0</td></tr>
+                        <tr><td width="35%">Roam Ôºö</td><td id="Status_Roam">No</td></tr>
+                        <tr><td width="35%">RRC State Ôºö</td><td id="Status_RRC">Connected</td></tr>
+                        </tbody></table>
+                    <!--lte signal strength-->
+                    <div style="width: 440px; float: left; background: #fff;margin-left: 10px;">
+                        <div style="box-shadow: 0 0 2px 0 rgba(0, 0, 0, .35), 0 0 2px 0 rgba(0, 0, 0, .12); border-radius: 8px;padding-top: 20px;padding-left: 15px;padding-bottom: 8px;">
+                            <div style="overflow: hidden;height: 40px;">
+                                <div style="float: left;"><label>RSRP1<img id="rsrp_icons0" style="vertical-align: middle; margin: 0 0.5rem" src="http://192.168.1.1/img/RSRP9.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp1">-101.8 dBm</span></p>
+                            </div>
+                            <div style="overflow: hidden;height: 40px;">
+                                <div style="float: left;"><label>RSRP2<img id="rsrp_icons1" style="vertical-align: middle; margin: 0 0.5rem" src="http://192.168.1.1/img/RSRP6.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp2">-111.7 dBm</span></p>
+                            </div>
+                            <div style="overflow: hidden;height: 40px;" id="RSRP3_out">
+                                <div style="float: left;"><label>RSRP3<img id="rsrp_icons2" style="vertical-align: middle; margin: 0 0.5rem;" src="http://192.168.1.1/img/RSRPEmpty.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp3">0 dBm</span></p>
+                            </div>
+                            <div style="overflow: hidden;height: 40px;" id="RSRP4_out">
+                                <div style="float: left"><label style="float: left;">RSRP4<img id="rsrp_icons3" style="vertical-align: middle; margin: 0 0.5rem;" src="http://192.168.1.1/img/RSRPEmpty.png"></label></div>
+                                <p style="font-size: 1.3rem; margin-top: 0px;float: left;"><span id="rsrp4">0 dBm</span></p>
+                            </div>
+                            <div class="cbi-value" style="margin: 0px 0 0px 0;">
+                                <input type="button" class="cbi-button cbi-button-edit" style="width:200px;background-color: #4c4d4f;color: #ffbc00;height: 35px;border-radius: 3px;cursor: pointer;margin-left: 87px;" title="Singal screen" value="Signal Screen" id="SingalScreen" size="0">
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!--Rate statistics-->
+                <fieldset style="clear: both;" id="sigle-apn-wan">
+                    <fieldset class="cbi-section" style="float: left;">
+                        <legend>Throughput Statistics</legend><span class="panel-title">Throughput Statistics</span>
+                        <div style="text-align: center;">
+                            <div style="width: 100%; background-color: #fff;">
+                                <div style="width:100%; height:260px; border:1px solid #000000; background-color:#FFFFFF">
+                                    <svg id="bwsvg" width="100%" height="100%" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                                        <line x1="0" y1="25%" x2="100%" y2="25%" style="stroke:black;stroke-width:0.1"></line>
+                                        <text id="label_75" x="20" y="24%" style="fill:#999999; font-size:9pt">470.53 kbit/s (58.82 kB/s)</text>
+
+                                        <line x1="0" y1="50%" x2="100%" y2="50%" style="stroke:black;stroke-width:0.1"></line>
+                                        <text id="label_50" x="20" y="49%" style="fill:#999999; font-size:9pt">313.68 kbit/s (39.21 kB/s)</text>
+
+                                        <line x1="0" y1="75%" x2="100%" y2="75%" style="stroke:black;stroke-width:0.1"></line>
+                                        <text id="label_25" x="20" y="74%" style="fill:#999999; font-size:9pt">156.84 kbit/s (19.61 kB/s)</text>
+
+                                        <polyline id="rx" points="0,260 0,260 15,260 30,260 45,260 60,260 75,260 90,260 105,260 120,260 135,260 150,260 165,260 180,260 195,260 210,260 225,260 240,260 255,260 270,260 285,260 300,260 315,260 330,260 345,260 360,260 375,260 390,260 405,260 420,260 435,260 450,260 465,260 480,260 495,260 510,260 525,260 540,260 555,260 570,260 585,260 600,260 615,260 630,260 645,260 660,260 675,260 690,260 705,260 720,260 735,260 750,260 765,260 780,260 795,260 810,260 825,24 840,255 855,246 870,253 885,227 900,227 900,260" style="fill:blue;fill-opacity:0.4;stroke:blue;stroke-width:1"></polyline>
+                                        <polyline id="tx" points="0,260 0,260 15,260 30,260 45,260 60,260 75,260 90,260 105,260 120,260 135,260 150,260 165,260 180,260 195,260 210,260 225,260 240,260 255,260 270,260 285,260 300,260 315,260 330,260 345,260 360,260 375,260 390,260 405,260 420,260 435,260 450,260 465,260 480,260 495,260 510,260 525,260 540,260 555,260 570,260 585,260 600,260 615,260 630,260 645,260 660,260 675,260 690,260 705,260 720,260 735,260 750,260 765,260 780,260 795,260 810,260 825,158 840,229 855,223 870,250 885,173 900,173 900,260" style="fill:green;fill-opacity:0.4;stroke:green;stroke-width:1"></polyline>
+                                    <line x1="0" y1="0" x2="0" y2="100%" style="stroke:black;stroke-width:0.1"></line><text x="5" y="15" style="fill:#999999; font-size:9pt">3m</text><line x1="300" y1="0" x2="300" y2="100%" style="stroke:black;stroke-width:0.1"></line><text x="305" y="15" style="fill:#999999; font-size:9pt">2m</text><line x1="600" y1="0" x2="600" y2="100%" style="stroke:black;stroke-width:0.1"></line><text x="605" y="15" style="fill:#999999; font-size:9pt">1m</text></svg>
+                                </div>
+
+                                <!--<embed id="bwsvg" style="width:100%; height:260px; border:1px solid #000000; background-color:#FFFFFF" src="data/bandwidth.svg">-->
+
+                            <div style="text-align:right;"><small id="scale">(3 minute window, 3 second interval)</small></div>
+                            <br>
+
+                            <table style="table-layout:fixed" cellspacing="5">
+                            <tbody><tr>
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong style="border-bottom:2px solid blue">DL:</strong></td>
+                            <td id="rx_bw_cur" style="text-align:left;">80.28 kbit/s<br>(10.04 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Average:</strong></td>
+                            <td id="rx_bw_avg" style="text-align:left;">67.94 kbit/s<br>(8.49 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Peak:</strong></td>
+                            <td id="rx_bw_peak" style="text-align:left;">570.34 kbit/s<br>(71.29 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Sum:</strong></td>
+                            <td id="rx_bw_sum" style="text-align:left;">11.37 MB<br>34798 PKG</td>
+                            </tr>
+                            <tr>
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong style="border-bottom:2px solid green">UL:</strong></td>
+                            <td id="tx_bw_cur" style="text-align:left;">211.66 kbit/s<br>(26.46 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Average:</strong></td>
+                            <td id="tx_bw_avg" style="text-align:left;">135.99 kbit/s<br>(17 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Peak:</strong></td>
+                            <td id="tx_bw_peak" style="text-align:left;">247.7 kbit/s<br>(30.96 kB/s)</td>
+
+                            <td style="width: 8%; text-align:left; vertical-align:center"><strong>Sum:</strong></td>
+                            <td id="tx_bw_sum" style="text-align:left;">24.75 MB<br>43243 PKG</td>
+                            </tr>
+                            </tbody>
+                            </table>
+                            </div>
+                        </div>
+                    </fieldset>
+                </fieldset>
+
+                <!--Device status-->
+                <!--<fieldset class="cbi-section">-->
+                    <!--<legend>Device Info</legend><span class="panel-title">Internet Status</span>-->
+                    <!--<div id="Bridge1Headline" class="sub_title">Bridge 1 Status</div>-->
+                    <!--<table style="width: 50%;float: left;">-->
+                        <!--<tbody class="gray_tbody">-->
+                        <!--&lt;!&ndash;<tr><td width="35%">Connection Status Ôºö</td><td id="ConnectedStatusStr"></td></tr>&ndash;&gt;-->
+                        <!--<div id="IPv4Info">-->
+                            <!--<tr><td width="35%">IPv4 Address Ôºö</td><td id="getWanIp"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Primary DNS Ôºö</td><td id="getDns1"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Secondary DNS Ôºö</td><td id="getDns2"></td></tr>-->
+                        <!--</div>-->
+                        <!--</tbody>-->
+                    <!--</table>-->
+                    <!--<table style="width: 50%;float: right;">-->
+                        <!--<tbody class="gray_tbody">-->
+                        <!--<div id="IPv6Info">-->
+                            <!--<tr><td width="35%">IPv6 Address Ôºö</td><td id="getWanIpv6" style="text-transform:lowercase;"></td></tr>-->
+                            <!--<tr><td width="35%">IPv6 Primary DNS Ôºö</td><td id="getDns3"></td></tr>-->
+                            <!--<tr><td width="35%">IPv6 Secondary DNS Ôºö</td><td id="getDns4"></td></tr>-->
+                        <!--</div>-->
+
+                        <!--</tbody>-->
+                    <!--</table>-->
+
+                    <!--<div id="BridgeIPInfo">-->
+                        <!--<div class="sub_title">Bridge 2 Status</div>-->
+                        <!--<table style="width: 50%;float: left;">-->
+                            <!--<tbody class="gray_tbody">-->
+                            <!--<tr><td width="35%">Connection Status Ôºö</td><td id="bridge_ConnectedStatusStr"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Address Ôºö</td><td id="bridge_getWanIp"></td></tr>-->
+                            <!--</tbody>-->
+                        <!--</table>-->
+                        <!--<table style="width: 50%;float: right;">-->
+                            <!--<tbody class="gray_tbody">-->
+                            <!--<tr><td width="35%">IPv4 Primary DNS Ôºö</td><td id="bridge_getDns1"></td></tr>-->
+                            <!--<tr><td width="35%">IPv4 Secondary DNS Ôºö</td><td id="bridge_getDns2"></td></tr>-->
+                            <!--</tbody>-->
+                        <!--</table>-->
+                    <!--</div>-->
+
+                <!--</fieldset>-->
+
+                <fieldset class="cbi-section" id="apn_out"><span class="panel-title">Internet Status</span><table style="width: 50%;float: left;"><tbody class="gray_tbody"><tr><td width="35%">Profile Name Ôºö</td><td>APN1</td></tr><tr><td width="35%">IPv4 Address Ôºö</td><td>100.67.173.31</td></tr><tr><td width="35%">IPv4 Primary DNS Ôºö</td><td>10.104.88.8</td></tr><tr><td width="35%">IPv4 Secondary DNS Ôºö</td><td>10.104.88.9</td></tr></tbody></table><table style="width: 50%;float: right;"><tbody class="gray_tbody"><tr><td width="35%" style="color: transparent">I</td><td style="color: transparent">D</td></tr><tr><td width="35%">IPv6 Address Ôºö</td><td>::</td></tr><tr><td width="35%">IPv6 Primary DNS Ôºö</td><td>::</td></tr><tr><td width="35%">IPv6 Secondary DNS Ôºö</td><td>::</td></tr></tbody></table><div style="color: transparent">f</div></fieldset>
+
+                <fieldset class="cbi-section">
+                    <legend>Device Info</legend><span class="panel-title">LAN Status</span>
+                    <table style="width: 50%; float: left;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">IPv4 Address Ôºö</td><td id="getLanIp">192.168.1.1</td></tr>
+                        <tr><td width="35%">IPv4 Netmask Ôºö</td><td id="getLanMask">255.255.255.0</td></tr>
+                        <tr><td width="35%">IPv4 MAC Address Ôºö</td><td id="getLanMac">30:a2:20:7c:90:8a</td></tr>
+                        </tbody>
+                    </table>
+
+                    <table style="width: 50%; float: right;">
+                        <tbody class="gray_tbody">
+                        <tr><td width="35%">IPv6 Address Ôºö</td><td id="getLanIpv6"></td></tr>
+                        <tr id="bridge1"><td width="35%">IPv6 Prefix Ôºö</td><td id="getLanIpv6Prefix"></td></tr>
+                        <tr id="bridge2"><td width="35%">Ipv6 Prefix Len Ôºö</td><td id="getLanIpv6PrefixLen"></td></tr>
+                        </tbody>
+                    </table>
+                </fieldset>
+
+                <!--dhcp cient list-->
+                <fieldset class="cbi-section" style="clear: both;">
+                    <legend>Devices List</legend><span class="panel-title">Devices List</span>
+                    <table id="dhcpclilisttable" width="100%" cellspacing="10"><tbody class="gray_tbody"><tr><th class="table_td" align="center">Host Name</th><th class="table_td" align="center">MAC Address</th><th class="table_td" align="center">IP Address</th><th class="table_td" align="center">Lease Time</th></tr><tr><td class="table_td" align="center" style="word-break:break-all">Xiaomi-13T</td><td class="table_td" align="center">1A:30:9D:F3:BC:6F</td><td class="table_td" align="center">192.168.1.12</td><td class="table_td" align="center">11:24:04</td></tr></tbody></table>
+                </fieldset>
+
+            </div>
+        </div>
+    </div>
+    <div id="footer">
+<span id="footer_left" class="footer_link"></span>
+<span id="footer_center"></span>
+<span id="footer_right" class="footer_link"></span>
+</div>
+
+    <!--Signal Screen-->
+    <div class="signal_screen" id="signal_screen" style="display: none;">
+        <div style="background: #fff;height: 413px;margin-top: -205px;" class="signal_screen_inside">
+            <div class="close_btn" id="close_btn"><img src="http://192.168.1.1/img/close1.png"></div>
+            <div class="out_side" style="height: 22rem;">
+                <div class="cbi-value" style="margin: 2rem 0 0 0;">
+                    <label>RSRP1<img id="enlarger_rsrp_icons0" style="vertical-align: middle; margin: 0 0.5rem" src="http://192.168.1.1/img/RSRP9.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp1">-101.8 dBm</span></p>
+                </div>
+                <div class="cbi-value" style="margin: 0px 0 0px 0;">
+                    <label>RSRP2<img id="enlarger_rsrp_icons1" style="vertical-align: middle; margin: 0 0.5rem" src="http://192.168.1.1/img/RSRP6.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp2">-111.5 dBm</span></p>
+                </div>
+
+                <div class="cbi-value" style="margin: 0px 0 0px 0;" id="RSRP3_shade">
+                    <label>RSRP3<img id="enlarger_rsrp_icons2" style="vertical-align: middle; margin: 0 0.5rem" src="http://192.168.1.1/img/RSRPEmpty.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp3">0 dBm</span></p>
+                </div>
+                <div class="cbi-value" style="margin: 0px 0 0px 0;" id="RSRP4_shade">
+                    <label>RSRP4<img id="enlarger_rsrp_icons3" style="vertical-align: middle; margin: 0 0.5rem" src="http://192.168.1.1/img/RSRPEmpty.png"></label>
+                    <p style="font-size: 1.3rem; margin-top: 0.5rem"><span id="enlarger_rsrp4">0 dBm</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+</body></html>
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/close1.png
+
+âPNG
+
+   IHDR   »   »   ≠XÆû  UIDATxúÌ›ªØÂáq#πtÅDRä(≤î§â,a…)àrE)#
+`Hr∏$1wrßßLAA·ÇH∂Ñ)R§¸.åDAät\Lb¿pB(NÒ§òùh·ÏÓŸ≥;Û~ﬂôy>“©y≥Û¯7Zˆú=rDí$Ií$Ií$Ií$Ií$Ií$Ií$©S¿q`gˆs∏5}&’8úòªoéßœ‘©Y/ ◊ÿo∏ÏG”gUÄ£≥{‚‚Ï˘¢¿ã¿âÙY76Ú‹íπ‹ï>∑≤f€‚Úö˜¿y‡X˙‹áB≥/b»÷g¿ÈÙ˘ï‹|≤¡}Û*p{˙¸kn.l0dÎ&tzïúeÒc¯∫˛|%=«ÅÄg∂≤µáõd2Ä”¨ˇ(æ πÙ,+wot0(4õ‰©ÙLÍ€oéy◊ÅùÙLKœv4hÀM2bt∑9Ê=óûk)‡•éá7…(—ÌÊò˜
+pKzæ}hﬁ÷ÌãõdDËgsÃ´Ô-‡k=1ní¡£øÕ1Ô;È9˜°˘?Ê}sì˝oé÷Nz÷}Ä;
+níA¢ÃÊh}#=ÔB¿’B¿M2 î€–º©SÁÁ˙ÄÁ]h6…ìÈôµe7¿ÖÙÃKﬂ>-x1å§bîè‡LzÓïÄ?æ >nUà≤èU≠ãÈπú^.|a‹$!≥9˛|/=˚Zh~[pìè-o√MR2õcèﬂ⁄]∏x≠Ö˙7IôÕqÿMœærë<ëû}j0éÕ`$£áqlá&í◊_@#)ÄLo3ñ8Z…Ë`›"…áIÁ0é~`$ÉáqÙ∏#$rq<êûΩ(rë<ûû}®0é≤0í¡¿820íÍaY4ëtı˜¥÷e$k «;«Áëâ‰F≤∆Qå§Gù0í8å£n¿å$Ç\¶grë<ñû=„å§åcò0íﬁa√F…õÖ_¿IDB&éw1énëâ‰:#é„å§3«8˜a$[¡8∆#Ÿπ8Jœ>)‰"y4=˚¶0éi¡H÷ÜqLM$óøÉä„ò6åd)2q\≈8ÍB&í®8åCÛ0íˇ√8¥p?è„–*L8rq<úû]á@.íGÇ3á÷«Ñ"¡8¥	öHﬁ*|„ç„–6q$d‚x„2ë¸É#¡8‘%F	∆°> ?`‡ëêã„«]Õ†ä1‡H0ï@.í≥[úŸ8Tä„PM$-|„*2q¸„–ë#uGÇq®d"π∆äH0’Ñä"¡8T#‡áÑ#!«Oí◊^‹|R¯›Nœ~ˆˇÌÙu◊Äêãƒ844è[+|√ñÙ>>Viå7„P7_$∆°n1ûHåC˝`¯ëá˙¸àaFb*É·EÚ>”Ùu”Ñ0úHåC4ë\âﬁ˛´á≤®7íkáj@}ëáÍB=ëáÍD>„P›Ä›P$+;Q™ÇÅHK‡#ñ¥Xq¥åDu°û8ZF¢:P_-#QıÀHîA˝q¥¸<ñ b8q¥åDe0‹ﬂ*4ıã·∆—Ú∑
+’ÜGÀH‘-∆GÀH‘∆GÀH¥∆GÀH¥¸„’“b¯ı“bdæ@ÁsﬂWà_†£Q—óy‚W∞©&T«‹ôåDy‰‚xdç≥âr»ƒÒkƒ1wF#Qy4qºU¯∆;TsgMDÚF2M(éπ3â˙G.éG;8ªë®?d‚∏NqÃÕ`$Íp?ècnñT$w=ã*¿à‚òõ…H¥=rq<V`6#—Ê»ƒqÉqÃÕh$:<ö8.æqä∆17k"í´…01°8Êf6å\èW0ªëh92q|Hq¥0-‹«ƒ„hëã‰°ÙÏZ „ÿ#—ë#—8ûHœ~åd⁄»ƒÒà£ÖëLMo~·GãL$Ôb$‰‚x2=˚¶0íi ««8éF2n«÷»EÚ`zˆQŒ`ù¿H∆Ö\O•gÔF2d‚∏…à„ha$√ÜqÙéL$Ô`$€°â„ç¬/‹§‚ha$√B.éß”≥ß`$√@&é2·8ZI›0é8rë<êûΩj¿ΩG0í∫êã„gÈŸkÖë‘ÅLˇ¬8Ñëd—ƒÒz·¿8ÅL$o3ıH0é¡¿H "«œ”≥FRô8˛çql#Èp∆1h‰"ŸMœﬁ+åc40ínëã„ÈŸ«
+#Èô8>¡8záëlá&é◊
+_@„(àL$Wz$«d`$áC.é_¶gü*åd=¿…ŸÕZöü N{Ö_˜=`'=˚ZÄS¿ÀÖ/–psTÉÃ&˘3ÌÙÏ~W¯¬GÖ»DÚ˚Ù‹+—<ZïÊcU•»<nÌ§Á^
+xæ‡Ö¯¯Uzf≠F˘Mr>=ÛR4ﬂ	Qäõc (ªInG”3Ô‹QË∏9à≤õ‰´Èy˜æ\hx7«@Qnì|3=Î>¿◊{˙ø¿Ø”sj;îŸ$ß“sÓÌyh7«H–ˇ&π==„B¿K=ÎÊ!˙€$Ø ∑§Á[x∂áÅ›#E?õ‰πÙ\Kw“›ﬂ∑˙¯Mz&ıãn7…U‡[ÈôVûÈhX7«D–›&˘mzñ∑∂“Õ1AløI˛ |)=«ZÄc¿•Ü‹Œ¶œØ‡n6˚5âW©ıù´ehﬁˆ=«˙´Û2›Ùπïúò›Î:Kü{c¿q‡Øœ=öM≥KçüüQƒÏ◊]‡‚í`o /'“gÌ‘,ñùŸœI‡÷ÙôT7ö«ıs˜ÕÒÙô$Ií$Ií$Ií$Ií$Ií$Ií$I“ÿ¸Œù}°,†À    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/RSRPEmpty.png
+
+âPNG
+
+   IHDR   Ì      u#o   tEXtSoftware Adobe ImageReadyq…e<  ÑiTXtXML:com.adobe.xmp     <?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:a06b6baf-cdd7-bf4d-91dd-0b095b9d8db7" xmpMM:DocumentID="xmp.did:4269831A9A7F11E6811787CE054C704C" xmpMM:InstanceID="xmp.iid:426983199A7F11E6811787CE054C704C" xmp:CreatorTool="Adobe Photoshop CC 2014 (Windows)"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:c6258ccb-598c-f94f-9671-4a22f01c62f1" stRef:documentID="adobe:docid:photoshop:b5aacb97-8ed0-11e6-bf9e-cc090d3b9875"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>‡e‘ê   NIDATx⁄Ï⁄A  AJpTˇZO†Ä?d&©ÅÀ>U5‡qÎ\fÇwu˜¥–1:ÉéA«Ët:£c–1ËÓ¬ﬂ&ÿ Ã«ÈË≠äH    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/RSRP6.png
+
+âPNG
+
+   IHDR   Ì      u#o   tEXtSoftware Adobe ImageReadyq…e<  ÑiTXtXML:com.adobe.xmp     <?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:a06b6baf-cdd7-bf4d-91dd-0b095b9d8db7" xmpMM:DocumentID="xmp.did:66D6DD929A7D11E696F3FEF62C614966" xmpMM:InstanceID="xmp.iid:66D6DD919A7D11E696F3FEF62C614966" xmp:CreatorTool="Adobe Photoshop CC 2014 (Windows)"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:c6258ccb-598c-f94f-9671-4a22f01c62f1" stRef:documentID="adobe:docid:photoshop:b5aacb97-8ed0-11e6-bf9e-cc090d3b9875"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>?p   úIDATx⁄Ï⁄°¬@Ü·+)` 4Æ®D±Ç}PH@¸uh√*ÍO!é<O“¥‚S◊W^	
+W˜O”4Çru]WüÎi~Ø¥õÁg«G⁄/Û≥√-]7˘ŸÍÚyn≥´ÒÏÙæ∑ŸŸdqˆ◊ˇ“»†c–1ËtåéA«†c–1:√U·ûEÓ	ı/gA—æ <ÎTŸå≈≤    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/RSRP9.png
+
+âPNG
+
+   IHDR   Ì      u#o   tEXtSoftware Adobe ImageReadyq…e<  ÑiTXtXML:com.adobe.xmp     <?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:a06b6baf-cdd7-bf4d-91dd-0b095b9d8db7" xmpMM:DocumentID="xmp.did:74E4210F9A7D11E692FDF55E465F2556" xmpMM:InstanceID="xmp.iid:74E4210E9A7D11E692FDF55E465F2556" xmp:CreatorTool="Adobe Photoshop CC 2014 (Windows)"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:c6258ccb-598c-f94f-9671-4a22f01c62f1" stRef:documentID="adobe:docid:photoshop:b5aacb97-8ed0-11e6-bf9e-cc090d3b9875"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>@(x   ∏IDATx⁄Ï⁄°
+AF·Yü¿¢AÀl∞.bì>è¡Á—$&ë≠Ü{À""ÇA¥¯ˆõ6åú&¸i8qºà8 r…˜ÑxƒKUìﬂ5≠€sy∫Y”û≠Ôn—∂gÀ´;ÌYˇ~LÕUµ±y›∆Ê¨÷⁄ù/ô9ÎvÚ¸42gYoø*&Êl>ÿíZŸ*<Ë†cÄé:t–1@«†cÄéÅy·ü¢¶™ûõ¯ [V$N79    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/Internet.png
+
+âPNG
+
+   IHDR         öal¡   gAMA  ±è¸a    cHRM  z&  ÄÑ  ˙   ÄË  u0  Í`  :ò  pú∫Q<  âPLTE   ˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇ   VÚ≈í   ÅtRNS é˚Ã!ì˝ı‹É˘F»‘t¸N“
+e˛\€vSjL∞z0èõò;¡-ÌpÄ¯á$Á‰PxﬂÎa^(÷Ò7m {ÕˆBQ}¿¬˙Xã”∂[ ¶Ω™i±úÔ£ÍRàícJ4Úê◊«–oÆºÏñØÊÜ¢MÛYâ)¢⁄ê£   bKGD àH   	pHYs    “›~¸  <IDAT(œmíi;q≈/c+ƒ»§å]vSîí¨ç%%[!k!˚ægÁ|s”„1˛3uﬂú˚¸Œõ{œΩD˙ Àß\≈¢®8áQÉ•eYº¶äJUfØÜ`!™±Ç∑ix≠(÷e¥æç,o–¸€µ†ïù”é6jÔËT⁄.t3FzIr¿I‘á~â1$∏‹x…	aP≥õo»èaâFDqÙüéçô'ê3#L™xjò	Œ"ûãòQ˘ºÅÖ≈%,[¢S˘
+è’µ¯:¥€ä™|{GI-ëvΩöˆˆ·qs)¿'∞””!é$:NËg?á]&∫∏º‚Ç◊∞0ÜÎ/H€nÔ„\F„èkg~BZëƒ3^‹⁄´Öçx%ÓâtınB*â9˚3>ïB·/Cr˙Î[œ~ âºFHz¬   %tEXtdate:create 2016-10-17T12:21:16+08:007Éñ∂   %tEXtdate:modify 2016-10-17T12:21:16+08:00Fﬁ.
+    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/Internet_No.png
+
+âPNG
+
+   IHDR         \¥«~   	pHYs     öú  
+MiCCPPhotoshop ICC profile  x⁄ùSwXì˜>ﬂ˜eVBÿ±ólÅ "#¨»Y¢í aÑ@≈Öà
+VúHUƒÇ’
+Hùà‚†(∏gAäàZãU\8Ó‹ßµ}zÔÌÌ˚◊˚ºÁúÁ¸ŒyœÄ&ëÊ¢j 9RÖ<:ÿèOHƒ…ΩÄH‡ ÊÀ¬g≈  yx~t∞?¸Øo  p’.$«·ˇÉ∫P&W  ë ‡"ÁêR ».T» » ∞S≥d
+ î  ly|B" ™ ÏÙI> ÿ©ì‹ ÿ¢© ç ô(G$@ª `UÅR,¿¬ †¨@".¿ÆÄY∂2GÄΩ véXê@` ÄôB,Ã  8 CÕ L†0“ø‡©_pÖ∏H ¿ÀïÕóK“3∏ï–wÚ‡‚!‚¬l±Ba)f	‰"úóõ#HÁLŒ  ˘—¡˛8?êÁÊ‰·ÊfÁlÔÙ≈¢˛ko">!Òﬂ˛ºå NœÔ⁄_ÂÂ÷p«∞uøk©[ ⁄V hﬂ˘]3€	†Z
+–z˘ãy8¸@û°P»<
+Ì%b°Ω0„ã>ˇ3·o‡ã~ˆ¸@˛€z qö@ô≠¿£É˝qanvÆRéÁÀB1n˜Á#˛«Ö˝é)—‚4±\,äÒXâ∏P"M«yπRëD!…ï‚È2Òñ˝	ìw ¨ÜO¿N∂µÀl¿~ÓãX“v @~Û-åë g42y˜  ìø˘è@+ Õó§„  ºË\®îL∆  D†Å*∞A¡¨¿ú¡º¿aD@$¿<B‰Ä
+°ñAT¿:ÿµ∞†ö·¥¡18Á‡\ÅÎp`û¬ºÜ	A»a!:àbéÿ"Œôé"aH4íÄ§ ÈàQ"≈»r§©Bjë]H#Ú-r9ç\@˙ê€» 2ä¸äºG1îÅ≤Q‘u@π®ä∆†s—t4]Äñ¢k—¥=Ä∂¢ß—KËut }äécÄ—1fåŸa\åáE`âX&«cÂX5Vè5cX7v¿ûaÔ$ãÄÏ^Ñ¬lÇêêGXLXC®%Ï#¥∫W	ÉÑ1¬'"ì®O¥%z˘ƒxb:±êXF¨&Ó!!û%^'_ìH$…í‰N
+!%ê2IIkH€H-§S§>“iúL&Îêm…ﬁ‰≤Ä¨ óë∑êêOí˚…√‰∑:≈à‚L	¢$R§îJ5e?Â•ü2Bô†™QÕ©û‘™à:üZIm†vP/Sá©4uö%ÕõCÀ§-£’–öigi˜h/Èt∫	›ÉEó–ó“kËÈÁÈÉÙwÜÉ«Hb(k{ß∑/ôL¶”óô»T0◊2ôgòòoUX*ˆ*|ë ï:ïVï~ïÁ™TUsU?’y™T´U´^V}¶FU≥P„©	‘´’©Uª©6ÆŒRwRèPœQ_£æ_˝Ç˙c≤ÜÖF†ÜH£Tc∑∆ç!∆2eÒXB÷rVÎ,kòMb[≤˘ÏLv˚v/{LSCs™f¨fëfùÊqÕ∆±‡9ŸúJŒ!ŒŒ{--?-±÷j≠f≠~≠7⁄z⁄æ⁄bÌrÌÌÎ⁄Ôupù@ù,ùı:m:˜u	∫6∫Q∫Ö∫€uœÍ>”cÎyÈ	ı ıÈ›—GımÙ£ıÍÔ÷Ô—7046êl18cÃêcËkòi∏—Ñ·®Àh∫ëƒh£—I£'∏&Óág„5x>f¨ob¨4ﬁe‹k<abi2€§ƒ§≈‰æ)Õîköf∫—¥”tÃÃ»,‹¨ÿ¨…Ïé9’úkûaæŸº€¸çÖ•Eú≈Jã6ã«ñ⁄ñ|ÀñMñ˜¨òV>VyVıV◊¨I÷\Î,Îm÷WlPWõõ:õÀ∂®≠õ≠ƒvõmﬂ‚è)“)ıSn⁄1Ï¸Ï
+ÏöÏÌ9ˆaˆ%ˆmˆœÃ÷;t;|rtuÃvlpºÎ§·4√©ƒ©√ÈWgg°sùÛ5¶KêÀóvóSmßäßnüzÀïÂÓ∫“µ”ı£õªõ‹≠Ÿm‘›Ã=≈}´˚M.õ…]√=ÔAÙ˜X‚qÃ„ùßõß¬ÛêÁ/^v^Y^˚ΩO≥ú&û÷0m»€ƒ[‡ΩÀ{`:>=e˙ŒÈ>∆>üzüáæ¶æ"ﬂ=æ#~÷~ô~¸û˚;˙À˝è¯ø·yÚÒN`¡ÂΩÅÅ≥kô•5çª/>B	Yrìo¿Ú˘c3‹g,ö— ùZ˙0Ã&L÷éÜœﬂ~o¶˘LÈÃ∂à‡Glà∏iô˘})*2™.ÍQ¥Stqt˜,÷¨‰Y˚gΩéÒè©åπ;€j∂rvg¨jlRlcÏõ∏Ä∏™∏Åxá¯EÒót$	Ìâ‰ƒÿƒ=â„sÁlö3ú‰öTñtcÆÂ‹¢πÊÈŒÀûw<Y5Yê|8Öòó≤?ÂÉ BP/OÂßnMÚÑõÖOEæ¢ç¢Q±∑∏J<íÊùVïˆ8›;}C˙hÜOFu∆3	OR+yëíπ#ÛMVD÷ﬁ¨œŸqŸ-9îúîú£Riñ¥+◊0∑(∑Of++ì‰yÊm ìá ˜‰#˘sÛ€lÖL—£¥RÆPL/®+x[[x∏HΩHZ‘3ﬂf˛Í˘#Ç|Ωê∞P∏∞≥ÿ∏xYÒ‡"øEª#ãSw.1]R∫dxi“}ÀhÀ≤ñ˝P‚XRUÚjy‹ÚéRÉ“••C+ÇW4ï©î…ÀnÆÙZπcaïdUÔjó’[V*ï_¨p¨®Æ¯∞F∏Ê‚WN_’|ıym⁄⁄ﬁJ∑ ÌÎHÎ§În¨˜YøØJΩjA’–Ü≠ÒçÂ_mJﬁt°zjıéÕ¥Õ Õ5a5Ì[Ã∂¨€Ú°6£ˆzù]ÀV˝≠´∑æŸ&⁄÷ø›w{ÛÉ;ﬁÔîÏºµ+xWkΩE}ın“ÓÇ›èb∫øÊ~›∏GwO≈ûè{•{ˆEÔÎjtol‹Øøø≤	mR6çH:pÂõÄo⁄õÌöwµpZ*¬AÂ¡'ﬂ¶|{„PË°Œ√‹√Õﬂô∑ıÎHy+“:øu¨-£m†=°ΩÔËå£ù^Gæ∑ˇ~Ô1„cu«5èWû†ù(=Ò˘‰Çì„ßdßûùN?=‘ô‹y˜L¸ôk]Q]ΩgCœû?tÓL∑_˜…ÛﬁÁè]ºpÙ"˜b€%∑K≠=Æ=G~p˝·HØ[oÎe˜ÀÌW<ÆtÙMÎ;—Ô”˙j¿’s◊¯◊.]üyΩÔ∆Ï∑n&›∏%∫ı¯vˆÌw
+ÓL‹]zèxØ¸æ⁄˝Í˙Í¥˛±e¿m‡¯`¿`œ√YÔ	áû˛îˇ”á·“GÃG’#F#çèùΩÚdŒì·ß≤ßœ ~VˇyÎs´Áﬂ˝‚˚KœX¸ÿ˘ãœøÆy©ÛrÔ´©Ø:«#«ºŒy=Ò¶¸≠Œ€}Ô∏Ô∫ﬂ«Ωô(¸@˛PÛ—˙c«ß–O˜>Á|˛¸/˜ÑÛ˚%“ü3  AYiTXtXML:com.adobe.xmp     <?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+            xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#"
+            xmlns:tiff="http://ns.adobe.com/tiff/1.0/"
+            xmlns:exif="http://ns.adobe.com/exif/1.0/">
+         <xmp:CreatorTool>Adobe Photoshop CC 2014 (Windows)</xmp:CreatorTool>
+         <xmp:CreateDate>2016-07-27T12:02:23+08:00</xmp:CreateDate>
+         <xmp:MetadataDate>2016-10-17T15:52:37+08:00</xmp:MetadataDate>
+         <xmp:ModifyDate>2016-10-17T15:52:37+08:00</xmp:ModifyDate>
+         <photoshop:ColorMode>3</photoshop:ColorMode>
+         <photoshop:ICCProfile>sRGB IEC61966-2.1</photoshop:ICCProfile>
+         <dc:format>image/png</dc:format>
+         <xmpMM:InstanceID>xmp.iid:f3d7f467-9c12-254e-8201-f3cf9e6a225b</xmpMM:InstanceID>
+         <xmpMM:DocumentID>adobe:docid:photoshop:9f7ff053-943e-11e6-81c1-d0ce6c4b5b17</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>xmp.did:a06b6baf-cdd7-bf4d-91dd-0b095b9d8db7</xmpMM:OriginalDocumentID>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>created</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:a06b6baf-cdd7-bf4d-91dd-0b095b9d8db7</stEvt:instanceID>
+                  <stEvt:when>2016-07-27T12:02:23+08:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Photoshop CC 2014 (Windows)</stEvt:softwareAgent>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:aa4f8b27-7cff-b94b-9b0c-483f83058532</stEvt:instanceID>
+                  <stEvt:when>2016-10-10T09:47:16+08:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Photoshop CC 2014 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:ecbb1d54-72bc-8048-8af7-128af56f24a7</stEvt:instanceID>
+                  <stEvt:when>2016-10-17T15:52:37+08:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Photoshop CC 2014 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>converted</stEvt:action>
+                  <stEvt:parameters>from application/vnd.adobe.photoshop to image/png</stEvt:parameters>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>derived</stEvt:action>
+                  <stEvt:parameters>converted from application/vnd.adobe.photoshop to image/png</stEvt:parameters>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:f3d7f467-9c12-254e-8201-f3cf9e6a225b</stEvt:instanceID>
+                  <stEvt:when>2016-10-17T15:52:37+08:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe Photoshop CC 2014 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+         <xmpMM:DerivedFrom rdf:parseType="Resource">
+            <stRef:instanceID>xmp.iid:ecbb1d54-72bc-8048-8af7-128af56f24a7</stRef:instanceID>
+            <stRef:documentID>adobe:docid:photoshop:b5aacb97-8ed0-11e6-bf9e-cc090d3b9875</stRef:documentID>
+            <stRef:originalDocumentID>xmp.did:a06b6baf-cdd7-bf4d-91dd-0b095b9d8db7</stRef:originalDocumentID>
+         </xmpMM:DerivedFrom>
+         <tiff:Orientation>1</tiff:Orientation>
+         <tiff:XResolution>720000/10000</tiff:XResolution>
+         <tiff:YResolution>720000/10000</tiff:YResolution>
+         <tiff:ResolutionUnit>2</tiff:ResolutionUnit>
+         <exif:ColorSpace>1</exif:ColorSpace>
+         <exif:PixelXDimension>23</exif:PixelXDimension>
+         <exif:PixelYDimension>26</exif:PixelYDimension>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                            
+<?xpacket end="w"?>’l>ô    cHRM  z%  ÄÉ  ˘ˇ  ÄÈ  u0  Í`  :ò  oí_≈F  qIDATx⁄úï…kTA∆ø'í öëÄ"â#5"¡àÀ¡Õü‡ID0J\pA<®ΩHé<®ÆAåN0bpª®àD≈5äxE≈M~^ÍAMÛÊÕ$√Î˛™˙ÎÍØ´zhø˘¿-`8Tƒ≈MÑ∏xM°u^˘f†%Ø zçp,ÿ‰=–^y?∞+?Ë»ˆU¿v‡è√î"ø‰¨Õë\RŒ∑xÂ68L–dNOî∑ãäÊıNÇG@6&°Z‡ö€‡úÄu¿0∞»nZmú6ô∞Ãó∏ã˝«Ä!;E|ƒ]`G	‚*‡π≈ﬂ˜é”¿cÀ4¬R¿y~„tŒôÄ8\µÿa`ÖwNrRÑãvüÄ`5∏$≤◊ÈΩoºM‘Ã1bÄgñêÄ%¿/√{£S˘≈ç@0/aÉ‡”Uÿ‡âYu^oéõ@5PW‚M¿Bk¥º´§÷∞CÎÄ¿mßõæwÅS¿Çôû:ù«Ω-gÄ;¿d€}#XñG≠÷∑ï¿LGr∏‰Ù/ üa"§ÿ<º5¨”öÌ£ùtOí|q‡=#⁄aÛj‡ãak¨÷;]=gãëgTh≥$µH˙'©«∞í6öØ_í∆Ã◊'ÈªäYÃ;NLßÜÂ’z.Iñt∞◊&˚vªÏBkìT+i‘ù.÷<y•#ÔJX≥÷æÉí^ñKﬁ,©¡∆≥ãƒg$≠∑q^“ﬂ$rØQŒ’˜–cç·ﬂÔ•¿®≈l(ı˘…rÎ ﬂ¡?˚–ú ˆÕ.V„≠ÛF`+pxGº])Á%MI™Mï¥Ãt^%iÆ§áívJ˙†ˆ ÒΩH[>˜y÷    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/Signal_5_3.png
+
+âPNG
+
+   IHDR   $      ﬂp˛E  iIDATxúÌóøN√0áøﬂŸEÌ#œ¿€∞±∞¸F¥bea„Uòx	$ê(‘Ò1$î°Aà4¯§H±ì≥æ‹ùπ;€Ñ-‡3ñáõ€[.¨'®Ë£Ã∂,å¨Ù+®5N÷
+
+} ˘q<X»Ç@]ò ªF$ŒŒ:›Ë)…
+T® W b®√¥uŒ5œ‰Óh6ÛÀ√S]Õ?‹{JxFUAÊÓ"4õ}¯’Ê7ÇlŸt]ÕW/<N¥jﬂVuwtê*† WoLπ¯∑+ΩOIc 9/âÊuî&¨Uw®ﬁ‡Ód™ùwf1é¿vÄPG}O’"öp07«S\ú˚ı4iœö•t«…üb°©WàeY´ÃteOoDJÌäÏÔéÒîÙ4êÄ(Ø´·&?À:l–QÜ
+?ÿÛ6Üy¬_1€„ y©eh6À!è$˙ˇÍ`ÎΩ Ë™ïéq¿î    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/port_up.png
+
+âPNG
+
+   IHDR         ÌiMø   sRGB ÆŒÈ   bKGD ˇ ˇ ˇ†Ωßì   	pHYs     öú   tIME‹	 •|©,  ˘IDATH«≈ñÀoTU«?Áqß3}H_”ŒÙ1-Q"hF7j®;„Fc4ò∏0∫0∆ï°—ÖkˇIL\·Z4
+Q$tH(©m)máŒÈÃ‘Œ}w:täöòx67Áûﬂ˝}Ô˜˚{qÚ‰I√ˇ∞4¿ë£á∑96ˇ‚m´É÷ñﬂ~Û]ºi áRH§î Ã∂Ä√ cÊü06ÊÅ∞!PJbÄlq^÷m=œ˝[A"‡m@•T()#œ∆”π…]ŒaÃV˚X¨ç……IÜáF∞¨∆¸¿o≤5[”¬ë“VZ_ÆÁqcˆÔæÛR*§î(•0∆P©V(›)2?7«–R%c∏ûKÜ€HΩÖi$≠]´q˙õ”¨¨,„˚>ºˇ!~‡„∫.kÂ5VWó©T´çpÃ\ùaÊÍâDúÉè=ŒÅÉècY1ß∂ÖÙ∆B”Ô†#—…ƒ¯^^Ìå1
+y*’*∂S√∂m<œ O∞ˇ—º¯¸$ã∑»Áó˘˛Ãv—ﬂóDIxÎñ1üb±»ÏÏ,„„„
+§Ñ∆†µB˚•Ji“©ùÏ›≥K[,-/27?ã„8 T*Uí˝…zÚô{XÎÕM3tµRÊ ÃÇ `µò ;ö%ùJ£T⁄ã32ú•∑ßÄï¸sÛ≥K:;:£<QÅà Àò3váb°ƒÿË≈RÅx{Ç„9T7¢xJ≠Ÿ®Ö¨U ¨oTên.ﬁdµpªπ»üñ˙n≠ômÎ|ﬂ√u\j5õtfê‰`/X_è ˝¿k|∏£SÑ.ÅaíøΩr7OÍÖRQ%ÜfK8ÔÈ\AÑAÙëåb≥⁄»M_¶T*·zKkÜ Ïüÿ…°Éçn^·&c•"©õ@j4oÇ  "`)¢:ïBrÍÎS¸p˛WJ^ZÑ»–¡6MÁï#áp]uf‹ïT!"∆¶%„≠K)çñ!]É{ÒR]dbÜÑˆÈåKóπ6øFº-Åhj£…Ω=Ωı&uΩêpõ‰⁄åâàz2XZ#ï‚´≥78≥ÿ«ûGËÈPtu*~ùæé≠}bÌoK4ßø/…@r†!µRVÉÒ˝[ﬂ›¥•Q^$[`ü~që≥”K%";í§≥≥ù≥ÆSSI˙3~"Ö÷miz∫{LcÄÀós—œ[∫QN€L'”à´eY L}˛33w»¶ª…é §‚Ùπ´ÿ∂K≤'¡±gŸõM€∂…dv!Ä´◊Ø1==Õë#GÈﬁ—”‘±T«÷˛˘Ï‘*kd”›Lå•©l8ú˚Âw<?`ˇhøyÄÆv´ﬁ(±X»ÁÏ¯1û<xàL&uØıÚˆå7qãeõ©óÿpC}ÏK±tªÃ≈‹<°1L>5 '«û∆“˜Œd‹Œ&ëË@kçÎ:T◊À∏M≥πÂ<.ñ¶NL≥·∆á{Ÿ3∂ì˘Â;\ÃÕaº˛¬nﬁ~ivmªûàõ	˘€oóÿ—€EÕ≠·±ò≈Ü≥~ü∫-§.ïm¶N‰p=ÿ=‘œƒX:ùû√ «g9êr…Âr-Ko◊p∫>4öÍ˘æâ◊RÍ„'r¯Å`4”ÕÓ±+k–∑éfy˘ô]ˇËn◊ÚcZﬂnÙóóû√©n∆«“‹*Tπê˚º˙‹·Áœ-˝Á◊€ø ÇP √£     IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/img/mbn-logo.png
+
+âPNG
+
+   IHDR  6   ¢   ¸‚z   sRGBŸ…,   	pHYs     öú  ﬂPLTE   ¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9ˇˇˇ¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9¶Œ9>Ä    ıtRNS ;rq"V}ù∑”ÚÒ’∏ûWo¨ﬂˇ¸bEå∆˚«éHÆ¯0Å–“Ñ iŒõ$ôò#˝	tR›·TÎ◊ñáıú…Â¥Çç∂œ´æyD1ÏË].
+3üøÍ/=Y¡>ÔsCM7≥îÊe˜ÉÌN€¶ΩI≈u≤_gµ∫àÈ‘mˇGjÖ~π˙2†Ûh[Fﬁ¬‚£)Á,B9™öL˘º∞p!äw√ˆÀØlS±-≠zëÃèZdïã\%'©®êaí ?Ÿ(ßPQf‰ì˛JÙ+â„4ÿk`^&‡¿*óÓnKÜ§|‹ÕX⁄8—O•cx:vÄ°® ú   	æIDATxúÌú˘cT’«"¢dÿSòñ@– 	F1@DRhïÄ(∏PE!BÉR\ê≈VEZ–¢“"§TñZ—ñUimµ“⁄’˛MÊû{ﬂ]Œ}≥0ì7MŒÁ'Œ˝ûwﬂ9_ﬂºıF«!Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç )M.iz©UlvYÛÀØhë¥l’∫M€vÌÎ±Æ4&Û:É¡¨N®ö›πK◊†B◊n9›ÎπƒÙ£]è\ÓGOClvÂUAîº^Ω}®5mËsµ‰E_MÃø&7-rÃıª÷óä”ÄÀ‘c©É"ˆœπŒnZY9◊˚T∑Øt–| ´o6≠éAÌ¸™›?j&ë‘°—M´Cˇ]7xÜiø—3GhÍ»Q√;áB7µπY˜zÙ-˛µ‡%JÛc∆é+êƒ“[eq|ø€&îqi‚§N∑Àj∆$™˜ã…R„ﬂl;EßfIÍÕﬂö®o\–È€RB◊;Í´hﬂë⁄æsZπ&ˆîMõéO0C6ÓÆTóõ&Ãt[æª@3Bº«„J9k∂Hõ›8n}Ôﬂwø©> ‘9ﬂÒö•˜\ë8®Ã+±Å]—n≈É¶ÍﬁÃ=m¢˜∑úä:”ãy‚◊ı0¢ﬁ&¨xDSÊóó—Ü¶â‰)*6}®‰≠~äã®rZÎæhfã≈Å@aUÂ"ÂÂ«·[u
++◊óê|ñÚFÛ0µWóπc’èIóÕ`’ÚÆ&Nìè•¨‡pÿÊé]I>É†œöyà∏íª∏;v…AçÒ´\ı1>85U[Õ	áSËõ6Ò˜yõ´±d~7ˆ§π•ãnZ≠ÖÁOµÑ°ßSQºh†ûm3&~∫|Àæã€ÚWlzV«÷åµ|Ë˘‰Wè∑†	)∞ÕòxÙò˚C,}®Î˘¿‹¥Z^æmÑëMIØ^È!.%9ªtgÊß¢ÕXv{n	ø{ùdu-,ﬁI˘0êıbÚÎózàKIŒ.≈Ã?Ç3–l~;ÒcàáHÉ˚*_ö’'ÙÚ+Ó»VæŸ´006˘ıK=ÿ¥ÓRÃΩ:ºÕ~~ÉÒ∞∞Ë™üî≥°WçÉ” çì)∫(‘ÁmÜeó?Ö˘Öp˚éV]ƒ›ƒk VB¸º0Ëui Î&Ü˘,;¡n‰QM·9`6á¸ÿBrÌÛ∆∞«∞NÌÿº÷`7»ôâﬁÄËMp„-à≈¡6P›QS>æöCå=a©`hÆ$bç`f‡)ﬁä)a{„7¸[K∑≥ËÁ,öÕﬂ{åÜÏ_ËÌı‚æ¡U·97{˙)¡ÍÄômµMW,ªä2≠E√ˆ∆œ˘ªŸFoC∏ÑÖï⁄)jã©õ·8¸;·õ√ª¶◊ºM√L∑O£€füŸküòÑçÌeÌ¬fo@˜˚XÿäE˚˘¨pg1ﬂ¥ml»DÔàD⁄ã&´U±ˆ`˚ŸËJ)¯>1ÉÔ.∞Ÿ;–}f$öPéΩZﬁ=pﬂxt?√√·6õ[Z˙^—‹Cö∑h≈÷È‹£WûÔ.Q€∫(?ª2¯x7ôÖk¿ƒ_I≠˜tóÖå´=Ó\	¡a»]„ÿ¡{Òv ÊŒe%n€‘]*ÂbÅÛk÷Ï˚,™>¬¬m,ÏV‡T¶D¥`ëV)‰ç¡6”Du@ìç»2fõ5≈c'Zπò£«X≥√XƒØX8B¸{1\ˆÇ„∞<ƒ∏»ö∂È.ög3L¥ŸÜ+µ±™yÿ÷ãE«¡ßlÚ'¸¶û z∞h"º.ö›6¨d´mÿ÷ˆÕ‚IQï¯l+Vé6˛>ÉÖ⁄˜â˛®	cò˙ã∂¿≥)æí0∫MQ{H±m÷Û°zíÄç∆≥fá≤Ë7Ã–Tv{˚nB7ñ{9ãvÉ„Ò‰xm3DÙRbH±Ó3€‡écÑøe·6€Í˙RÀñLπã,7áEá¿∂&…∞-ålie€÷Ï·|uD,Ú¯p∫ªÓyWF÷	˜^Ñˇ*·Âˇ˙≈?È4ü€Wøˇ⁄ÜU∫ü5{Ñ|≠÷Gé	ªrä¸{◊«ëËwÅzidÖ“ÔÄmh•õ°›ì,<	aKÛ˘i*SNùÜ¯%HeO˝¸o9®gX®æﬁç√6Ã∑z≤ÕË©Ù(¥ª‚'!•o7ÒNPŒ¬ ¸ºG≤Ë®˘,º¬e gõ]Cî€ˆ	Ù«?LuÇ8¯©ÊZñ/îùg1_Î¡>ª%“ {â2I∂≈rﬂ&•÷ómŒÆH{B´&_ï`•bµ3<àØ´!àÁ◊≠6ö…Û˘B]qüàmaM1ÔÈP%€º|3*≠{ÚÚY∫ãèZ˛a!åı^$Ø˚#åÒèzÓì˝ ˚'Ú'≠ùQˆÌ5 ‹P≠=UHémr9Hp3e≠ÌaQÿémá≤7„éàó!¸Èµ ¡‡˛î€´î<€∞Cœ(UÁD–ˇ» æ‹†ºV˜⁄_≈ƒenéìí†m;»ê Ÿë6”ÇÊ9|1ÔëjlÜ·†N÷∆„≥kiSµÕcfRYXdq≠çH·◊’ÿˆ◊Ú|˝›[ú∂ôM †J¬∂Eü⁄nõs∫u≠©H¯ú«6ÁÆÀÂ‚µMoBœ≤*â€fÃmVØ⁄V~≤‹ﬁ2®
+u
+€Åπv7Wg\¥mñZ£∂v∂yùƒê·–˘‡˘∂n8‰ı/”Z/uµÚ>™ºƒÛDL¨«“Ylsêˇx™"≈Ï˚z9•›ß#"o„ròπ\˛£ò≤*nv=*ú>áy–∞®ÜVµG™øü>}™∂⁄j≈ó‹óé»DáÑk!DmhàUœ%ß£dæ˝Ö◊·¥LàWß§Œ4„úh7Ø‘3ÒBç»‹gà˝Ø‚1„/ê$“ﬂ˜y¸©À'Î›¥C]˝WW˝[ÍJM'Vúr[=œÈø$√Mö£´•èª¢ÚøAS–QÍ∫‚ër#!ˇ!9cè¶fﬂ.âb›Q#`ﬁór„Ö˝.Ïñƒïá’á~ÚñÆ}•®ØÁ“˝Eˇﬂ2‰˝cÿÄ√ˇ\66ß‰î¶¸À›h√˚gjTqqˇZÖœÉ1Q(-¿
+jÎ∆qï˘˜WàK:ÎJËbÕ¸´ﬁGæ∂¸iê†ÍÇú˛Åniæ_Ö˚L˚˝^∆ùò¶fwV‘QŸ˛‘úTùg1m≤±^~≠+f¸w≠’¶ü5úÀ=˙…Ñ≈ÉJVùE‘∆«ˆ{7mΩ·| X|†b]Øñøgqˆm⁄ÿw¿∏h/ Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç Ç ¯©ÙKå¿k    IENDÆB`Ç
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/css/box_menu.css
+
+@charset "utf-8";
+
+a:link { color: rgb(170, 170, 170); text-decoration: none; }
+
+a:visited { color: rgb(170, 170, 170); }
+
+#sidebar li a i { opacity: 0.5; margin-top: 2px; }
+
+#sidebar { display: block; float: left; position: relative; width: 180px; z-index: 16; }
+
+#sidebar > ul { list-style: none; margin: 0px; padding: 0px; position: inherit; width: 180px; }
+
+#sidebar > ul > li { display: block; position: relative; border-bottom: 1px solid rgb(255, 253, 244); line-height: 20px; }
+
+#sidebar > ul > li > a { padding: 0.5rem 1rem; display: block; color: rgb(255, 255, 255); font-size: 1.15rem; }
+
+#sidebar > ul > li > a:hover { background-color: rgb(212, 212, 212); }
+
+#sidebar > ul > li > a > i { margin-right: 10px; }
+
+#sidebar > ul > li > a.active { text-decoration: none; }
+
+#sidebar > ul li ul { display: none; margin: 0px; padding: 0px; background-color: black; }
+
+#sidebar > ul li.open ul { display: block; }
+
+#sidebar > ul li ul li a { padding: 0.4rem 0rem 0.4rem 2.5rem; display: block; color: white; }
+
+#sidebar > ul li ul li a:hover { background-color: rgb(212, 212, 212); }
+
+.green { border-left: 5px solid rgb(167, 205, 57); background-color: rgb(167, 205, 57) !important; }
+
+#sidebar > ul li ul li:first-child a { border-top: 0px; }
+
+#sidebar > ul li ul li:last-child a { border-bottom: 0px; }
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: http://192.168.1.1/css/index.css
+
+@charset "utf-8";
+
+.left-menu { position: relative; width: 260px; min-height: 500px; display: inline-block; padding-top: 20px; background-color: rgb(252, 252, 252); user-select: none; box-sizing: border-box; height: 100%; }
+
+.left-menu-router { color: rgb(0, 0, 0); text-decoration: none; display: table-cell; vertical-align: middle; width: 260px; height: 48px; font-size: 18px; cursor: pointer; box-sizing: border-box; }
+
+.router-two { font-size: 14px; }
+
+.left-menu-active { color: rgb(0, 125, 255); }
+
+.left-menu-router:hover { background-color: rgb(243, 243, 243); }
+
+.left-menu-arrow_close { margin: 8px 0px 0px; height: 0px; width: 0px; border-top: 5px solid rgb(75, 75, 75); border-left: 5px solid rgba(0, 0, 0, 0); border-right: 5px solid rgba(0, 0, 0, 0); }
+
+.left-menu-arrow_open { border-bottom: 5px solid rgb(0, 125, 255); border-top: 0px solid rgb(0, 125, 255); }
+
+.pop-win[data-v-1b4eb8f6] { width: 524px; position: fixed; bottom: 0px; z-index: 1; }
+
+.pop-win .pop-dialog[data-v-1b4eb8f6] { width: 502px; margin: 12px auto; background: rgb(255, 255, 255); border-radius: 12px; box-shadow: rgb(102, 102, 102) 0px 0px 15px -5px; }
+
+.pop-win .pop-dialog-title[data-v-1b4eb8f6] { height: 49px; font-size: 16px; border-bottom: 1px solid rgb(233, 233, 233); }
+
+.pop-win .pop-dialog-title div[data-v-1b4eb8f6] { display: inline-block; padding: 13px 18px 0px; }
+
+.pop-win .pop-dialog-title div i[data-v-1b4eb8f6] { font-size: 24px; color: rgb(0, 125, 255); cursor: pointer; }
+
+.pop-win .pop-dialog-content[data-v-1b4eb8f6] { min-height: 100px; font-size: 14px; }
+
+.pop-win .pop-dialog-list[data-v-1b4eb8f6] { width: 464px; margin: 0px auto; }
+
+.pop-win .pop-dialog-item[data-v-1b4eb8f6] { height: 80px; line-height: 80px; border-bottom: 1px solid rgb(233, 233, 233); position: relative; cursor: pointer; }
+
+.pop-win .pop-dialog-item div[data-v-1b4eb8f6] { display: inline-block; }
+
+.pop-win .pop-dialog-item-title[data-v-1b4eb8f6] { margin: 0px 5px; }
+
+.pop-win .pop-dialog-item-icon[data-v-1b4eb8f6] { margin: 0px 20px; }
+
+.pop-win .pop-dialog-item i[data-v-1b4eb8f6] { font-size: 18px; }
+
+.pop-win .pop-dialog-item-content[data-v-1b4eb8f6] { padding: 20px 0px 30px; border-bottom: 1px solid rgb(233, 233, 233); word-break: break-word; }
+
+.pop-win .pop-dialog-item-limit-title[data-v-1b4eb8f6] { margin: 20px 0px 50px; }
+
+.pop-win .pop-dialog-item-limit-time[data-v-1b4eb8f6] { margin-top: 10px; color: rgb(0, 125, 255); text-align: center; cursor: pointer; }
+
+.pop-win .pop-dialog-item-upgrade-title[data-v-1b4eb8f6] { margin-top: 20px; }
+
+.pop-win .pop-dialog-item-upgrade-tips[data-v-1b4eb8f6] { color: rgb(255, 51, 32); }
+
+.pop-win .pop-dialog-item-upgrade .check-box-label[data-v-1b4eb8f6] { cursor: pointer; }
+
+.pop-win .el-icon-caret-top[data-v-1b4eb8f6] { color: rgb(0, 125, 255); }
+
+.img { width: 28px; height: 28px; overflow: hidden; background-repeat: no-repeat; background-position: left -124px; }
+
+.index { position: relative; height: 100%; min-width: 1350px; }
+
+.menu { height: 78px; width: 100%; background-color: rgb(0, 125, 255); clear: both; }
+
+.menu tr { display: flex; justify-content: space-between; }
+
+.menu-table { border-spacing: 0px; border-collapse: collapse; margin: 0px auto; left: 0px; min-width: 1000px; }
+
+.menu-table td { font-size: 18px; height: 78px; text-align: center; cursor: pointer; padding: 0px 10px; }
+
+.menu-table .menu-router { color: rgb(153, 203, 255); text-decoration: none; height: 100%; width: 100%; line-height: 78px; }
+
+.menu-table .menu-router div { display: inline; }
+
+.menu-table .menu-router i { font-size: 22px; }
+
+.menu-table .active { color: rgb(255, 255, 255); }
+
+.index-content { clear: both; width: 1000px; margin: 0px auto; min-height: calc(100% - 218px); height: auto; font-size: 0px; position: relative; }
+
+.index-one-content { clear: both; min-width: 1000px; margin: 0px auto; min-height: calc(100% - 218px); height: auto; }
+
+.index-one-content-other { clear: both; width: 1000px; margin: 0px auto; min-height: calc(100% - 218px); height: auto; }
+
+.index-one-content-home { clear: both; width: 100%; margin: 0px auto; min-height: calc(100% - 218px); height: auto; }
+
+.index-menu-empty { position: absolute; top: 0px; height: 100%; width: 260px; background: rgb(252, 252, 252); z-index: 0; }
+
+.right-content { width: calc(100% - 260px); box-sizing: border-box; padding-top: 40px; font-size: 14px; display: inline-block; vertical-align: top; }
+
+.right-content2 { width: calc(100% - 400px); box-sizing: border-box; padding-top: 40px; font-size: 14px; display: inline-block; vertical-align: top; margin-left: 170px; }
+
+.icon { width: 1em; height: 1em; vertical-align: -0.15em; fill: currentcolor; overflow: hidden; }
+------MultipartBoundary--6WljTQuWH1rI4IKsCzvTBy0clKeqlA3BMHNXDEnuUM------
